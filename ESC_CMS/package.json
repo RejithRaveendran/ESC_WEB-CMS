@@ -1,0 +1,17 @@
+{
+  "name": "esc-content-studio",
+  "private": true,
+  "description": "ESC Content Studio – the content management system for the ESC and DVGW websites",
+  "scripts": {
+    "dev:api": "php -S localhost:8080 -t public backend/dev-router.php",
+    "dev:admin": "npm run dev --prefix admin",
+    "build": "npm run build --prefix admin",
+    "test": "node --test tests/api",
+    "test:e2e": "node --experimental-websocket tests/e2e/websites.e2e.mjs && node --experimental-websocket tests/e2e/admin.e2e.mjs && node --experimental-websocket tests/e2e/features.e2e.mjs",
+    "content:extract": "node tools/extract-legacy.mjs",
+    "content:import": "php backend/cli.php import tools/seed.json",
+    "content:publish": "php backend/cli.php publish",
+    "content:verify": "php backend/cli.php export .verify-tmp && node tools/verify-roundtrip.mjs .verify-tmp",
+    "check:bigrock": "bash tests/bigrock-sim/check-all.sh"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+admin/node_modules/
+backend/config.local.php
+backend/data/
+public/uploads/*
+!public/uploads/.htaccess
+public/assets/
+public/index.html
+*.log
+.DS_Store
+.verify-tmp/

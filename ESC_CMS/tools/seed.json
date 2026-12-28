@@ -1,0 +1,3507 @@
+{
+ "shared_company": [
+  {
+   "slug": "main",
+   "data": {
+    "name": "ESC Utility Services Pvt. Ltd.",
+    "addressLines": [
+     "Module 2605, 6th Floor, Yamuna Building",
+     "Technopark Phase III campus",
+     "Trivandrum 695583, Kerala, India"
+    ],
+    "phone": "+91 471 40660 71",
+    "email": "info@esc-ind.com",
+    "website": ""
+   }
+  }
+ ],
+ "dvgw_settings": [
+  {
+   "slug": "main",
+   "data": {
+    "division": "Certification & German Market Access",
+    "tagline": "Your Trusted Partner for DVGW Certification and German Market Access",
+    "mainSite": "https://esc-india.netlify.app/"
+   }
+  }
+ ],
+ "dvgw_process": [
+  {
+   "slug": "consultation",
+   "data": {
+    "n": 1,
+    "title": "Initial Consultation",
+    "duration": "1–2 weeks",
+    "text": "We discuss your products, export goals and target customers in Germany, and confirm whether DVGW certification is the right route.",
+    "deliverables": [
+     "Scope discussion",
+     "Non-disclosure agreement",
+     "Product list"
+    ]
+   }
+  },
+  {
+   "slug": "feasibility",
+   "data": {
+    "n": 2,
+    "title": "Feasibility Assessment",
+    "duration": "1–2 weeks",
+    "text": "We identify the applicable DVGW rules, EN standards and hygiene requirements, and estimate effort, cost and timeline.",
+    "deliverables": [
+     "Applicable standards list",
+     "Effort and budget estimate",
+     "Go / no-go recommendation"
+    ]
+   }
+  },
+  {
+   "slug": "documentation",
+   "data": {
+    "n": 3,
+    "title": "Documentation Review",
+    "duration": "2–4 weeks",
+    "text": "Our engineers review your drawings, material declarations, quality records and test reports against certification-body expectations.",
+    "deliverables": [
+     "Document register",
+     "Review comments",
+     "Translation needs"
+    ]
+   }
+  },
+  {
+   "slug": "gap",
+   "data": {
+    "n": 4,
+    "title": "Gap Analysis",
+    "duration": "1–3 weeks",
+    "text": "We compare your product and factory against every requirement and produce a prioritised action plan to close the gaps.",
+    "deliverables": [
+     "Gap report",
+     "Corrective action plan",
+     "Responsibility matrix"
+    ]
+   }
+  },
+  {
+   "slug": "test-prep",
+   "data": {
+    "n": 5,
+    "title": "Testing Preparation",
+    "duration": "2–6 weeks",
+    "text": "We define the test programme, select representative samples, run pre-tests and prepare the test application.",
+    "deliverables": [
+     "Test programme",
+     "Sample plan",
+     "Pre-test results"
+    ]
+   }
+  },
+  {
+   "slug": "lab",
+   "data": {
+    "n": 6,
+    "title": "Laboratory Testing",
+    "duration": "2–5 months",
+    "text": "Accredited laboratories in Germany or Europe carry out type testing. We coordinate samples, shipping, queries and re-tests.",
+    "deliverables": [
+     "Lab coordination",
+     "Test reports",
+     "Deviation handling"
+    ]
+   }
+  },
+  {
+   "slug": "audit",
+   "data": {
+    "n": 7,
+    "title": "Factory Audit",
+    "duration": "1–2 months",
+    "text": "The certification body inspects your factory production control. We prepare your team with mock audits and on-site support.",
+    "deliverables": [
+     "Mock audit",
+     "Audit checklist",
+     "Closure of findings"
+    ]
+   }
+  },
+  {
+   "slug": "submission",
+   "data": {
+    "n": 8,
+    "title": "Certification Submission",
+    "duration": "2–4 weeks",
+    "text": "We compile the complete certification file and submit it to the certification body, then manage all clarifications.",
+    "deliverables": [
+     "Certification dossier",
+     "Submission tracking",
+     "Query responses"
+    ]
+   }
+  },
+  {
+   "slug": "approval",
+   "data": {
+    "n": 9,
+    "title": "Approval",
+    "duration": "4–8 weeks",
+    "text": "The certification body evaluates the results and issues the certificate and registration number.",
+    "deliverables": [
+     "Certificate",
+     "Marking guidance",
+     "Certificate register entry"
+    ]
+   }
+  },
+  {
+   "slug": "market-entry",
+   "data": {
+    "n": 10,
+    "title": "German Market Entry",
+    "duration": "Ongoing",
+    "text": "We support your launch in Germany: technical sales documents, distributor introductions, tenders and surveillance audits.",
+    "deliverables": [
+     "German-language documents",
+     "Market introduction",
+     "Surveillance support"
+    ]
+   }
+  }
+ ],
+ "dvgw_services": [
+  {
+   "slug": "readiness",
+   "data": {
+    "icon": "ClipboardCheck",
+    "title": "Certification Readiness Assessment",
+    "short": "A structured check of how ready your product, documentation and factory are for DVGW certification.",
+    "points": [
+     "Product and standard mapping",
+     "Documentation completeness score",
+     "Factory readiness review",
+     "Effort, cost and timeline estimate"
+    ]
+   }
+  },
+  {
+   "slug": "documentation",
+   "data": {
+    "icon": "FileText",
+    "title": "Documentation Support",
+    "short": "Preparing and structuring the technical file that certification bodies expect, in English and German.",
+    "points": [
+     "Technical file structure",
+     "Material declarations",
+     "German translation coordination",
+     "Revision and version control"
+    ]
+   }
+  },
+  {
+   "slug": "technical-review",
+   "data": {
+    "icon": "Ruler",
+    "title": "Technical Review",
+    "short": "An engineering review of designs, materials and test data before anything goes to a laboratory.",
+    "points": [
+     "Drawing and BOM review",
+     "Material suitability checks",
+     "Test data plausibility",
+     "Design-freeze recommendation"
+    ]
+   }
+  },
+  {
+   "slug": "gap-analysis",
+   "data": {
+    "icon": "SearchCheck",
+    "title": "Gap Analysis",
+    "short": "A clause-by-clause comparison against DVGW rules and EN standards, with a prioritised action plan.",
+    "points": [
+     "Requirement-by-requirement matrix",
+     "Risk-ranked gaps",
+     "Corrective action plan",
+     "Progress re-assessment"
+    ]
+   }
+  },
+  {
+   "slug": "interpretation",
+   "data": {
+    "icon": "BookOpen",
+    "title": "DVGW Requirements Interpretation",
+    "short": "Clear explanations of German technical rules and what they mean for your specific product.",
+    "points": [
+     "Applicable DVGW worksheets",
+     "EN / DIN standard mapping",
+     "Hygiene (UBA) requirements",
+     "Written guidance notes"
+    ]
+   }
+  },
+  {
+   "slug": "testing",
+   "data": {
+    "icon": "FlaskConical",
+    "title": "Testing Coordination",
+    "short": "Selecting accredited laboratories, planning samples and managing the test programme from start to finish.",
+    "points": [
+     "Laboratory selection",
+     "Sample planning and logistics",
+     "Test progress follow-up",
+     "Re-test management"
+    ]
+   }
+  },
+  {
+   "slug": "cb-coordination",
+   "data": {
+    "icon": "Building2",
+    "title": "Certification Body Coordination",
+    "short": "A single point of contact between your team and the German certification body.",
+    "points": [
+     "Application handling",
+     "Query and clarification management",
+     "Fee and schedule coordination",
+     "Communication in German"
+    ]
+   }
+  },
+  {
+   "slug": "audit-prep",
+   "data": {
+    "icon": "ShieldCheck",
+    "title": "Audit Preparation",
+    "short": "Preparing your factory and people for the initial inspection and ongoing surveillance audits.",
+    "points": [
+     "Mock factory audits",
+     "Factory production control set-up",
+     "Staff briefing",
+     "Finding closure support"
+    ]
+   }
+  },
+  {
+   "slug": "tracking",
+   "data": {
+    "icon": "GanttChart",
+    "title": "Project Tracking",
+    "short": "Transparent milestones, pending actions and documents in the secure ESC client portal.",
+    "points": [
+     "Milestone dashboard",
+     "Pending-action lists",
+     "Document exchange",
+     "Regular status reports"
+    ]
+   }
+  },
+  {
+   "slug": "post-cert",
+   "data": {
+    "icon": "BadgeCheck",
+    "title": "Post-Certification Support",
+    "short": "Keeping certificates valid and putting them to work in the German market.",
+    "points": [
+     "Surveillance audit support",
+     "Change and extension applications",
+     "Certificate renewal",
+     "Market-entry support"
+    ]
+   }
+  }
+ ],
+ "dvgw_industries": [
+  {
+   "slug": "valves",
+   "data": {
+    "title": "Valve Manufacturers",
+    "text": "Gate, ball, butterfly and check valves for water supply."
+   }
+  },
+  {
+   "slug": "pipes",
+   "data": {
+    "title": "Pipe Manufacturers",
+    "text": "PE, PVC-U, ductile iron, steel and composite pipes."
+   }
+  },
+  {
+   "slug": "fittings",
+   "data": {
+    "title": "Pipe Fittings Manufacturers",
+    "text": "Press, compression, threaded and electrofusion fittings."
+   }
+  },
+  {
+   "slug": "meters",
+   "data": {
+    "title": "Water Meter Manufacturers",
+    "text": "Mechanical and static meters for utilities."
+   }
+  },
+  {
+   "slug": "pumps",
+   "data": {
+    "title": "Pump Manufacturers",
+    "text": "Centrifugal, submersible and booster pumps."
+   }
+  },
+  {
+   "slug": "industrial",
+   "data": {
+    "title": "Industrial Water Equipment",
+    "text": "Components for municipal and industrial water systems."
+   }
+  },
+  {
+   "slug": "treatment",
+   "data": {
+    "title": "Water Treatment Equipment",
+    "text": "Filters, softeners, UV and membrane systems."
+   }
+  },
+  {
+   "slug": "exporters",
+   "data": {
+    "title": "Export-Oriented Industrial Companies",
+    "text": "Manufacturers building a structured route into the EU."
+   }
+  },
+  {
+   "slug": "engineering",
+   "data": {
+    "title": "Engineering Manufacturing Companies",
+    "text": "Precision component and assembly manufacturers."
+   }
+  }
+ ],
+ "dvgw_faqs": [
+  {
+   "slug": "faq-01",
+   "data": {
+    "group": "About DVGW",
+    "q": "What is DVGW?",
+    "a": "DVGW (Deutscher Verein des Gas- und Wasserfaches e.V.) is the German technical and scientific association that sets the rules for the drinking-water sector. Founded in 1859, it publishes the technical rules German water utilities follow. Through its certification body, DVGW CERT GmbH, it certifies products, companies and specialists against these rules and the related European standards."
+   }
+  },
+  {
+   "slug": "faq-02",
+   "data": {
+    "group": "About DVGW",
+    "q": "Is DVGW certification mandatory in Germany?",
+    "a": "For many drinking-water products, DVGW certification is not legally required in every case. In practice, however, German utilities, installers, wholesalers and public tenders expect it as proof of conformity with the generally accepted rules of technology. For products in contact with drinking water, the German Drinking Water Ordinance also requires materials to meet the hygiene criteria of the German Environment Agency (UBA), and certification is the usual way to demonstrate this."
+   }
+  },
+  {
+   "slug": "faq-03",
+   "data": {
+    "group": "About DVGW",
+    "q": "Who requires DVGW certification?",
+    "a": "Manufacturers of products used in German drinking-water systems: valves, pipes, fittings, pumps, water meters, water treatment equipment and their components. Indian manufacturers who want to sell to German utilities, distributors or OEMs usually need it to be considered at all."
+   }
+  },
+  {
+   "slug": "faq-04",
+   "data": {
+    "group": "About DVGW",
+    "q": "Which products can be certified?",
+    "a": "Products used in water supply and in building installations, including valves, pipes, fittings and connectors, pumps, water meters, filters and softeners, and backflow preventers. Our Certification Knowledge Center lists typical requirements for each category."
+   }
+  },
+  {
+   "slug": "faq-05",
+   "data": {
+    "group": "Process & timelines",
+    "q": "How long does certification take?",
+    "a": "Typically 6 to 12 months from application to certificate. Simple products with complete documentation can be faster. Products that need long-term tests, such as plastic pipes, or new materials take longer. Good preparation is the biggest factor you can control."
+   }
+  },
+  {
+   "slug": "faq-06",
+   "data": {
+    "group": "Process & timelines",
+    "q": "What does the certification process involve?",
+    "a": "Application and document review, type testing of samples at an accredited laboratory, an initial inspection of your factory production control, evaluation by the certification body and issue of the certificate. After that, regular surveillance audits keep the certificate valid."
+   }
+  },
+  {
+   "slug": "faq-07",
+   "data": {
+    "group": "Process & timelines",
+    "q": "How long is a DVGW certificate valid?",
+    "a": "Certificates are issued for a limited period, commonly up to five years, subject to the certification body's conditions and successful surveillance. Changes to the product, materials or production site must be reported and may require additional testing."
+   }
+  },
+  {
+   "slug": "faq-08",
+   "data": {
+    "group": "Documents",
+    "q": "What documents are required?",
+    "a": "Typically: company registration, product datasheets, technical drawings, material specifications, quality certificates (for example ISO 9001), existing test reports, manufacturing process documentation, product images, inspection records and factory information. The Product Certification Requirements page has a checklist for each product category."
+   }
+  },
+  {
+   "slug": "faq-09",
+   "data": {
+    "group": "Documents",
+    "q": "Do documents have to be in German?",
+    "a": "Many certification bodies accept technical documents in English. Product marking, installation instructions and user information for the German market are usually expected in German. ESC coordinates professional technical translation where needed."
+   }
+  },
+  {
+   "slug": "faq-10",
+   "data": {
+    "group": "Costs",
+    "q": "How much does certification cost?",
+    "a": "Costs depend on the product range, the number of test samples, the scope of laboratory testing, travel for the factory audit and annual surveillance fees. Laboratory and certification-body fees are charged directly by those bodies. After a short feasibility assessment, ESC gives you a transparent estimate before any commitment."
+   }
+  },
+  {
+   "slug": "faq-11",
+   "data": {
+    "group": "Costs",
+    "q": "Can costs be reduced?",
+    "a": "Yes. Good grouping of product variants, using materials that already hold approvals, complete documentation and in-house pre-testing all reduce laboratory costs and failed tests. Most of our preparation work is aimed at avoiding expensive re-tests."
+   }
+  },
+  {
+   "slug": "faq-12",
+   "data": {
+    "group": "Working with ESC",
+    "q": "How can ESC help?",
+    "a": "ESC acts as your intermediary and project manager. We interpret the requirements, prepare and review documentation, close gaps, coordinate laboratories and the certification body in German, prepare your factory for audits and support your entry into the German market."
+   }
+  },
+  {
+   "slug": "faq-13",
+   "data": {
+    "group": "Working with ESC",
+    "q": "Is ESC a certification body?",
+    "a": "No. ESC is an independent consulting and coordination partner. Certificates are issued only by the certification body, for example DVGW CERT GmbH. This independence lets us represent your interests throughout the process."
+   }
+  },
+  {
+   "slug": "faq-14",
+   "data": {
+    "group": "Working with ESC",
+    "q": "Do you support markets beyond Germany?",
+    "a": "Yes. DVGW certification is widely recognised in Austria, Switzerland and other European markets, and many requirements overlap with European standards. We can advise on related schemes and on combined certification strategies for the EU."
+   }
+  }
+ ],
+ "dvgw_timeline": [
+  {
+   "slug": "milestone-1",
+   "data": {
+    "label": "Foundation",
+    "title": "ESC established at Technopark, Trivandrum",
+    "text": "Set up to give German utility companies a dependable partner for data, back-office processes and software."
+   }
+  },
+  {
+   "slug": "milestone-2",
+   "data": {
+    "label": "Growth",
+    "title": "Indo-German utility expertise",
+    "text": "Years of work with water utilities, alongside sister and group companies in Germany."
+   }
+  },
+  {
+   "slug": "milestone-3",
+   "data": {
+    "label": "Quality",
+    "title": "ISO/IEC 27001:2022 certified",
+    "text": "Information security and data protection built into every engagement."
+   }
+  },
+  {
+   "slug": "milestone-4",
+   "data": {
+    "label": "Market entry",
+    "title": "Market Entry & Compliance services",
+    "text": "Structured market-entry support for companies moving between India and Europe."
+   }
+  },
+  {
+   "slug": "milestone-5",
+   "data": {
+    "label": "2026",
+    "title": "Certification & German Market Access division",
+    "text": "A dedicated division that guides Indian manufacturers through DVGW certification."
+   }
+  }
+ ],
+ "dvgw_common_documents": [
+  {
+   "slug": "company-registration",
+   "data": {
+    "title": "Company Registration",
+    "detail": "Certificate of incorporation, GST registration, IEC (Importer-Exporter Code) and the legal address of the manufacturer and every production site."
+   }
+  },
+  {
+   "slug": "product-datasheets",
+   "data": {
+    "title": "Product Datasheets",
+    "detail": "Current datasheets for every model and size in scope: nominal sizes (DN), pressure ratings (PN/MOP), temperature range, media and intended application."
+   }
+  },
+  {
+   "slug": "technical-drawings",
+   "data": {
+    "title": "Technical Drawings",
+    "detail": "Dimensioned general-arrangement and sectional drawings with part lists, revision status and tolerances. All wetted parts must be identifiable."
+   }
+  },
+  {
+   "slug": "material-specifications",
+   "data": {
+    "title": "Material Specifications",
+    "detail": "Material designation (EN / ISO / ASTM) for every component, especially wetted metals, elastomers, plastics, coatings and lubricants, with supplier declarations."
+   }
+  },
+  {
+   "slug": "quality-certificates",
+   "data": {
+    "title": "Quality Certificates",
+    "detail": "ISO 9001 certificate and scope, quality manual, and mill test certificates (EN 10204 3.1) for raw materials."
+   }
+  },
+  {
+   "slug": "test-reports",
+   "data": {
+    "title": "Existing Test Reports",
+    "detail": "Previous type tests, hydrostatic and leak-tightness tests, endurance tests, and any approvals already held (e.g. WRAS, ACS, KIWA, NSF, BIS)."
+   }
+  },
+  {
+   "slug": "process-documentation",
+   "data": {
+    "title": "Manufacturing Process Documentation",
+    "detail": "Process flow chart, control plan, work instructions, and a list of critical processes such as casting, machining, welding, moulding and assembly."
+   }
+  },
+  {
+   "slug": "product-images",
+   "data": {
+    "title": "Product Images",
+    "detail": "High-resolution photos of each product type, nameplate and marking, packaging, and cut-away or exploded views where available."
+   }
+  },
+  {
+   "slug": "inspection-records",
+   "data": {
+    "title": "Inspection Records",
+    "detail": "Incoming, in-process and final inspection records, calibration status of measuring equipment, and non-conformity handling records."
+   }
+  },
+  {
+   "slug": "factory-information",
+   "data": {
+    "title": "Factory Information",
+    "detail": "Site address, layout, production capacity, key machinery, in-house test facilities, organisation chart and the contact person for audits."
+   }
+  }
+ ],
+ "dvgw_categories": [
+  {
+   "slug": "valves",
+   "data": {
+    "name": "Valves",
+    "image": "/images/hero-valve.jpg",
+    "summary": "Gate, ball, butterfly, check and pressure-reducing valves for drinking water supply, and building installations.",
+    "products": [
+     "Gate valves",
+     "Ball valves",
+     "Butterfly valves",
+     "Check / non-return valves",
+     "Pressure-reducing valves"
+    ],
+    "standards": [
+     {
+      "code": "DIN EN 1074 (series)",
+      "title": "Valves for water supply – fitness-for-purpose requirements and verification tests"
+     },
+     {
+      "code": "DIN EN 13828",
+      "title": "Manually operated copper-alloy and stainless-steel ball valves for potable water in buildings"
+     },
+     {
+      "code": "DIN EN 1213",
+      "title": "Copper-alloy stop valves for potable water in buildings"
+     },
+     {
+      "code": "DIN EN 12266-1",
+      "title": "Industrial valves – pressure tests, test procedures and acceptance criteria"
+     },
+     {
+      "code": "UBA evaluation criteria",
+      "title": "German Environment Agency hygiene criteria for materials in contact with drinking water (organic materials and metals)"
+     }
+    ],
+    "testFocus": [
+     "Hydrostatic shell and seat tightness",
+     "Operating torque and endurance cycles",
+     "Flow characteristics",
+     "Material hygiene of wetted parts (elastomers, coatings, lubricants)",
+     "Marking and documentation"
+    ],
+    "extraDocuments": [
+     "Torque and endurance test data",
+     "Elastomer and coating compound certificates",
+     "Actuator / gearbox specifications (if supplied)"
+    ],
+    "preparation": [
+     "Define the exact product range in scope: types, DN sizes and PN classes. Group them into product families for efficient type testing.",
+     "Compile a bill of materials for every wetted component and check each material against the UBA positive lists.",
+     "Freeze the design. Changes after test samples are sent usually trigger re-testing.",
+     "Run in-house pre-tests (shell, seat, torque) to the target EN standard before sending samples to an accredited laboratory.",
+     "Prepare product marking that meets the standard and leaves space for the certification mark."
+    ],
+    "mistakes": [
+     "Using elastomers or lubricants without drinking-water hygiene evidence. This is the most common reason samples fail.",
+     "Submitting drawings without revision control, or drawings that do not match the samples.",
+     "Grouping too many variants together, so the laboratory requests additional samples.",
+     "Underestimating the cycle-endurance tests, which can take several weeks."
+    ],
+    "timeline": "6–10 months"
+   }
+  },
+  {
+   "slug": "pipes",
+   "data": {
+    "name": "Pipes",
+    "image": "/images/pipes.jpg",
+    "summary": "Polyethylene, PVC-U, ductile iron, steel, stainless-steel and multilayer composite pipes for water networks and building installations.",
+    "products": [
+     "PE 80 / PE 100 pressure pipes",
+     "PVC-U pressure pipes",
+     "Ductile iron pipes",
+     "Steel and stainless-steel pipes",
+     "Multilayer composite pipes"
+    ],
+    "standards": [
+     {
+      "code": "DIN EN 12201-2",
+      "title": "Polyethylene (PE) piping systems for water supply – pipes"
+     },
+     {
+      "code": "DVGW GW 335-A2",
+      "title": "Plastic piping systems in water distribution – pipes made of PE 80 and PE 100"
+     },
+     {
+      "code": "DIN EN ISO 1452-2",
+      "title": "PVC-U piping systems for water supply – pipes"
+     },
+     {
+      "code": "DIN EN 545",
+      "title": "Ductile iron pipes, fittings and accessories for water pipelines"
+     },
+     {
+      "code": "DVGW GW 541",
+      "title": "Stainless-steel pipes for drinking water installations"
+     },
+     {
+      "code": "DVGW W 542",
+      "title": "Composite pipes in drinking water installations"
+     }
+    ],
+    "testFocus": [
+     "Long-term hydrostatic strength",
+     "Raw-material (compound) qualification",
+     "Dimensional conformity",
+     "Slow crack growth / resistance to point loads (PE)",
+     "Hygiene of pipe material and linings"
+    ],
+    "extraDocuments": [
+     "Compound / resin supplier approvals and data sheets",
+     "Extrusion or casting process parameters",
+     "Batch traceability and marking concept"
+    ],
+    "preparation": [
+     "Confirm that your resin or compound already holds the required hygiene and material approvals. Certified compounds shorten the process considerably.",
+     "Define the dimension series (SDR / pressure classes) and select representative sizes for type testing.",
+     "Set up batch traceability from raw material to the pipe marking.",
+     "Validate in-house release tests such as melt flow rate, dimensions and hydrostatic tests, with calibrated equipment.",
+     "Prepare the factory production control documentation for the initial inspection."
+    ],
+    "mistakes": [
+     "Switching resin suppliers during certification without notifying the certification body.",
+     "Marking that leaves out required information such as material, SDR, production date or batch.",
+     "Missing calibration records for the hydrostatic test rigs.",
+     "Underestimating long-term tests: some hydrostatic tests run for 1,000 hours or more."
+    ],
+    "timeline": "8–12 months"
+   }
+  },
+  {
+   "slug": "fittings",
+   "data": {
+    "name": "Fittings",
+    "image": "/images/fittings.jpg",
+    "summary": "Press, compression, threaded and electrofusion fittings, and pipe connectors for drinking water installations.",
+    "products": [
+     "Press fittings (copper, stainless steel, multilayer)",
+     "Brass compression and threaded fittings",
+     "PE electrofusion and spigot fittings",
+     "Transition and flange adaptors"
+    ],
+    "standards": [
+     {
+      "code": "DVGW W 534",
+      "title": "Pipe connectors and pipe joints in drinking water installations"
+     },
+     {
+      "code": "DIN EN 1254 (series)",
+      "title": "Copper and copper-alloy plumbing fittings"
+     },
+     {
+      "code": "DIN EN 12201-3",
+      "title": "PE piping systems for water supply – fittings"
+     },
+     {
+      "code": "DVGW GW 335-B2",
+      "title": "Plastic piping systems in water distribution – fittings made of PE"
+     },
+     {
+      "code": "UBA metal evaluation basis",
+      "title": "Approved metallic materials (for example certain brass alloys) for contact with drinking water"
+     }
+    ],
+    "testFocus": [
+     "Joint tightness under pressure and vacuum",
+     "Pull-out resistance",
+     "Temperature cycling",
+     "Dezincification resistance (brass)",
+     "Sealing element hygiene"
+    ],
+    "extraDocuments": [
+     "System compatibility matrix (pipes, tools, press contours)",
+     "Sealing-ring compound certificates",
+     "Brass alloy composition analysis"
+    ],
+    "preparation": [
+     "Specify the complete jointing system: fitting, pipe type and pressing tool or contour. Approvals are often granted per system.",
+     "Check every brass alloy against the UBA list of approved metallic materials. Lead content is critical.",
+     "Prepare samples across the full size range for pull-out and temperature-cycling tests.",
+     "Document the installation instructions in German or English as required.",
+     "Align the product marking and traceability with the certification requirements."
+    ],
+    "mistakes": [
+     "Using brass alloys that are not on the UBA approved-materials list.",
+     "Testing fittings without defining the compatible pipe and tool system.",
+     "Missing dezincification test results for brass in water contact.",
+     "Incomplete installation instructions."
+    ],
+    "timeline": "6–9 months"
+   }
+  },
+  {
+   "slug": "pumps",
+   "data": {
+    "name": "Pumps",
+    "image": "/images/pumps.jpg",
+    "summary": "Centrifugal, submersible, booster and circulation pumps that come into contact with drinking water in supply systems and buildings.",
+    "products": [
+     "End-suction centrifugal pumps",
+     "Submersible borehole pumps",
+     "Pressure booster sets",
+     "Drinking-water circulators"
+    ],
+    "standards": [
+     {
+      "code": "UBA evaluation criteria",
+      "title": "Hygiene requirements for all wetted materials: impellers, casings, seals, coatings"
+     },
+     {
+      "code": "DIN EN 809",
+      "title": "Pumps and pump units for liquids – common safety requirements"
+     },
+     {
+      "code": "DIN EN ISO 9906",
+      "title": "Rotodynamic pumps – hydraulic performance acceptance tests"
+     },
+     {
+      "code": "Regulation (EU) 547/2012",
+      "title": "Ecodesign requirements for water pumps (minimum efficiency index)"
+     },
+     {
+      "code": "Machinery Regulation / CE",
+      "title": "EU machinery safety and CE marking requirements, which apply in parallel"
+     }
+    ],
+    "testFocus": [
+     "Material hygiene of all wetted components",
+     "Hydraulic performance verification",
+     "Mechanical seal and elastomer suitability",
+     "Coating evaluation (e.g. epoxy)",
+     "Electrical and machinery safety (CE)"
+    ],
+    "extraDocuments": [
+     "Performance curves and test-bench certificates",
+     "Coating system approvals",
+     "CE declaration of conformity and technical file"
+    ],
+    "preparation": [
+     "List every wetted material, including small parts such as O-rings, wear rings and lubricants.",
+     "Confirm that coatings and elastomers come from suppliers with drinking-water approvals.",
+     "Align hydraulic test data with ISO 9906 acceptance grades.",
+     "Prepare the CE technical file in parallel. German customers expect both.",
+     "Identify a representative pump size for each hydraulic family."
+    ],
+    "mistakes": [
+     "Overlooking minor wetted components such as gaskets and lubricants in the hygiene assessment.",
+     "Coatings applied by sub-contractors without documented process control.",
+     "Performance curves that are not backed by calibrated test-bench data.",
+     "Treating DVGW and CE as interchangeable. They cover different requirements."
+    ],
+    "timeline": "6–10 months"
+   }
+  },
+  {
+   "slug": "water-meters",
+   "data": {
+    "name": "Water Meters",
+    "image": "/images/water-meter.jpg",
+    "summary": "Mechanical and static (ultrasonic or electromagnetic) cold-water meters for utility billing and sub-metering.",
+    "products": [
+     "Single-jet and multi-jet meters",
+     "Woltmann meters",
+     "Ultrasonic static meters",
+     "Electromagnetic meters",
+     "Meter connection fittings"
+    ],
+    "standards": [
+     {
+      "code": "Directive 2014/32/EU (MID), Annex MI-001",
+      "title": "Measuring Instruments Directive – metrological conformity of water meters"
+     },
+     {
+      "code": "DIN EN ISO 4064 (series)",
+      "title": "Water meters for cold potable water and hot water"
+     },
+     {
+      "code": "DVGW W 406",
+      "title": "Volume and flow meters in water supply – selection, sizing and installation"
+     },
+     {
+      "code": "UBA evaluation criteria",
+      "title": "Hygiene of wetted meter materials"
+     },
+     {
+      "code": "MessEG / MessEV",
+      "title": "German Measurement and Verification Act and Ordinance (national implementation)"
+     }
+    ],
+    "testFocus": [
+     "Metrological accuracy across the flow range (Q1–Q4)",
+     "Pressure loss and durability",
+     "Hygiene of wetted materials",
+     "Environmental and EMC tests (static meters)",
+     "Software and data-interface verification"
+    ],
+    "extraDocuments": [
+     "MID type-examination certificate (Module B) or plan for obtaining it",
+     "Accuracy test protocols",
+     "Firmware / software description (static meters)"
+    ],
+    "preparation": [
+     "Clarify the regulatory route: MID conformity (through a notified body) is mandatory, while DVGW certification adds hygiene and suitability evidence that German utilities expect.",
+     "Prepare metrological test data across the full flow range.",
+     "Document the wetted materials, including the register, measuring chamber and seals.",
+     "For static meters, prepare software and EMC documentation early.",
+     "Plan the quality-system module (Module D or F) alongside product testing."
+    ],
+    "mistakes": [
+     "Assuming DVGW certification replaces MID approval. It does not.",
+     "Insufficient durability test data.",
+     "Missing documentation of software versions for static meters.",
+     "Late involvement of the notified body."
+    ],
+    "timeline": "8–14 months"
+   }
+  },
+  {
+   "slug": "water-treatment",
+   "data": {
+    "name": "Water Treatment Equipment",
+    "image": "/images/water-treatment.jpg",
+    "summary": "Point-of-entry filters, softeners, scale-prevention devices, UV disinfection and membrane systems for drinking water.",
+    "products": [
+     "Mechanical filters",
+     "Ion-exchange water softeners",
+     "Scale-prevention devices",
+     "UV disinfection systems",
+     "Membrane / RO systems"
+    ],
+    "standards": [
+     {
+      "code": "DIN EN 13443-1",
+      "title": "Mechanical filters for drinking water installations (80 µm to 150 µm)"
+     },
+     {
+      "code": "DIN EN 14743 / DIN 19636-100",
+      "title": "Water softeners for drinking water installations"
+     },
+     {
+      "code": "DVGW W 512",
+      "title": "Test procedure for assessing the effectiveness of scale-prevention devices"
+     },
+     {
+      "code": "DVGW W 294 (series)",
+      "title": "UV devices for disinfection in water supply"
+     },
+     {
+      "code": "DIN EN 1717",
+      "title": "Protection against pollution of potable water and requirements for backflow-prevention devices"
+     },
+     {
+      "code": "UBA evaluation criteria",
+      "title": "Hygiene of materials, resins and media in contact with drinking water"
+     }
+    ],
+    "testFocus": [
+     "Performance and effectiveness (filtration, softening capacity, UV dose)",
+     "Microbiological safety",
+     "Pressure resistance and tightness",
+     "Backflow protection",
+     "Hygiene of resins, membranes and housings"
+    ],
+    "extraDocuments": [
+     "Process and P&ID diagrams",
+     "Media / resin / membrane supplier approvals",
+     "Operating and maintenance manual"
+    ],
+    "preparation": [
+     "Define the claimed performance precisely. Testing verifies exactly what you claim.",
+     "Collect approvals for all treatment media, resins and membranes.",
+     "Document regeneration, disinfection and maintenance procedures.",
+     "Verify the backflow-protection concept against EN 1717.",
+     "Prepare German-language operating instructions for the end user."
+    ],
+    "mistakes": [
+     "Making performance claims that are not supported by test data.",
+     "Using treatment media without drinking-water approvals.",
+     "Neglecting microbiological growth risks in stagnation zones.",
+     "Incomplete maintenance instructions."
+    ],
+    "timeline": "8–12 months"
+   }
+  }
+ ],
+ "dvgw_resources": [
+  {
+   "slug": "what-is-dvgw-certification",
+   "data": {
+    "type": "DVGW Article",
+    "title": "What is DVGW certification? A guide for Indian manufacturers",
+    "summary": "What DVGW is, why German buyers ask for it and how the certification works, in plain language.",
+    "date": "2026-11-10",
+    "readMinutes": 7,
+    "tags": [
+     "DVGW",
+     "basics",
+     "Germany"
+    ],
+    "body": [
+     {
+      "p": "If you have spoken to a German utility, wholesaler or OEM about supplying valves, pipes, fittings or meters, you have almost certainly been asked: \"Is it DVGW certified?\" This article explains what that question means."
+     },
+     {
+      "h": "Who is DVGW?"
+     },
+     {
+      "p": "DVGW (Deutscher Verein des Gas- und Wasserfaches e.V.) is the German technical and scientific association that sets the rules for the drinking-water sector. Founded in 1859, it writes the technical rules, the DVGW worksheets (Arbeitsblätter), that German water utilities follow. Its certification body, DVGW CERT GmbH, certifies products against these rules and the related European standards."
+     },
+     {
+      "h": "Why does it matter commercially?"
+     },
+     {
+      "p": "German utilities and installers rely on the \"generally accepted rules of technology\". A DVGW certificate is the most widely recognised evidence that a product meets them. Without it, many tenders and distributor listings are simply not accessible."
+     },
+     {
+      "h": "What does certification involve?"
+     },
+     {
+      "ul": [
+       "Review of the technical documentation",
+       "Type testing of product samples at an accredited laboratory",
+       "An initial inspection of the factory production control",
+       "Evaluation and issue of the certificate",
+       "Regular surveillance to keep the certificate valid"
+      ]
+     },
+     {
+      "p": "The process typically takes 6 to 12 months. Preparation is the factor you can influence most."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "drinking-water-hygiene-uba-criteria",
+   "data": {
+    "type": "German Standards",
+    "title": "Drinking-water hygiene: understanding the UBA evaluation criteria",
+    "summary": "Why the materials in your product matter as much as its performance, and how the German Environment Agency's criteria affect certification.",
+    "date": "2026-10-28",
+    "readMinutes": 6,
+    "tags": [
+     "hygiene",
+     "UBA",
+     "materials",
+     "TrinkwV"
+    ],
+    "body": [
+     {
+      "p": "The German Drinking Water Ordinance (TrinkwV) requires that materials in contact with drinking water do not harm water quality. The German Environment Agency (Umweltbundesamt, UBA) defines binding evaluation criteria for organic materials, metals, and cementitious and enamel materials."
+     },
+     {
+      "h": "What this means for manufacturers"
+     },
+     {
+      "ul": [
+       "Every wetted component counts, including O-rings, lubricants and coatings.",
+       "Metallic materials must appear on the UBA list of approved metallic materials. For brass, lead content is critical.",
+       "Organic materials such as elastomers and plastics need evidence of conformity, usually from the compound supplier."
+      ]
+     },
+     {
+      "h": "Practical tip"
+     },
+     {
+      "p": "Before designing your test programme, build a wetted-materials bill of materials and check each item. Choosing approved compounds early avoids months of delay."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "certification-preparation-checklist",
+   "data": {
+    "type": "Certification Guide",
+    "title": "The 10-document certification preparation guide",
+    "summary": "The documents every certification body will ask for, and how to prepare each one properly.",
+    "date": "2026-10-15",
+    "readMinutes": 8,
+    "tags": [
+     "documents",
+     "checklist",
+     "preparation"
+    ],
+    "body": [
+     {
+      "p": "Incomplete or inconsistent documents are the most common cause of delay. These ten document groups form the core of almost every DVGW application."
+     },
+     {
+      "ul": [
+       "Company registration and legal entity details",
+       "Product datasheets for the complete range in scope",
+       "Revision-controlled technical drawings",
+       "Material specifications for all wetted components",
+       "Quality certificates such as ISO 9001",
+       "Existing test reports and approvals",
+       "Manufacturing process documentation and control plan",
+       "Product images and marking",
+       "Inspection and calibration records",
+       "Factory information for the audit"
+      ]
+     },
+     {
+      "h": "Consistency is key"
+     },
+     {
+      "p": "The drawings, the samples and the datasheets must describe the same product. Certification bodies check this carefully."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "exporting-to-germany-guide",
+   "data": {
+    "type": "Export Guide",
+    "title": "Exporting industrial water products from India to Germany",
+    "summary": "Market structure, buyer expectations and the documents you need beyond certification.",
+    "date": "2026-09-30",
+    "readMinutes": 9,
+    "tags": [
+     "export",
+     "Germany",
+     "market access"
+    ],
+    "body": [
+     {
+      "p": "Germany is Europe's largest market for water infrastructure products. Its buyers are demanding, loyal and highly standards-driven."
+     },
+     {
+      "h": "Who buys?"
+     },
+     {
+      "ul": [
+       "Municipal utilities (Stadtwerke) and water associations, often through public tenders",
+       "Specialist wholesalers serving installers",
+       "OEMs integrating components into larger systems"
+      ]
+     },
+     {
+      "h": "Beyond the certificate"
+     },
+     {
+      "ul": [
+       "German-language technical documentation and installation instructions",
+       "CE marking where EU directives or regulations apply",
+       "Reliable delivery and spare-parts availability",
+       "A local point of contact for technical questions"
+      ]
+     },
+     {
+      "p": "Certification opens the door. Service quality and documentation keep it open."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "dvgw-vs-ce-marking",
+   "data": {
+    "type": "German Standards",
+    "title": "DVGW certification vs. CE marking: what's the difference?",
+    "summary": "Two different systems with different purposes. Many products need both.",
+    "date": "2026-09-12",
+    "readMinutes": 5,
+    "tags": [
+     "CE",
+     "DVGW",
+     "regulation"
+    ],
+    "body": [
+     {
+      "p": "CE marking shows conformity with EU legislation such as the Machinery Regulation, the Pressure Equipment Directive or the Measuring Instruments Directive. Where the law requires it, it is mandatory."
+     },
+     {
+      "p": "DVGW certification shows conformity with German technical rules and the relevant European product standards, including hygiene requirements for drinking water. It is market-driven and widely expected."
+     },
+     {
+      "h": "In practice"
+     },
+     {
+      "p": "A pump sold for drinking-water use in Germany will usually need CE marking for machinery safety and evidence of hygiene and suitability, typically a DVGW certificate. A water meter needs MID conformity and benefits from DVGW evidence of material hygiene."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "factory-audit-preparation",
+   "data": {
+    "type": "Certification Guide",
+    "title": "Preparing your factory for the initial inspection",
+    "summary": "What German auditors look for in factory production control, and how to prepare your team.",
+    "date": "2026-08-26",
+    "readMinutes": 7,
+    "tags": [
+     "audit",
+     "factory",
+     "quality"
+    ],
+    "body": [
+     {
+      "p": "The initial inspection confirms that your factory can consistently produce the product that was tested. Auditors focus on control, traceability and records."
+     },
+     {
+      "ul": [
+       "Incoming material inspection and supplier control",
+       "Process control at critical steps",
+       "Calibrated measuring and test equipment",
+       "Final inspection and release testing",
+       "Traceability from raw material to the finished product",
+       "Handling of non-conforming products and complaints"
+      ]
+     },
+     {
+      "h": "Run a mock audit"
+     },
+     {
+      "p": "A mock audit two to four weeks before the real one, run against the certification body's checklist, is the most effective preparation."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "industry-update-trinkwv-2023",
+   "data": {
+    "type": "Industry Update",
+    "title": "Industry update: the revised German Drinking Water Ordinance",
+    "summary": "The 2023 revision of the TrinkwV and what it means for suppliers of drinking-water products.",
+    "date": "2026-08-05",
+    "readMinutes": 4,
+    "tags": [
+     "TrinkwV",
+     "regulation",
+     "update"
+    ],
+    "body": [
+     {
+      "p": "Germany's revised Drinking Water Ordinance came into force in 2023, implementing the EU Drinking Water Directive (EU) 2020/2184. It reinforces risk-based approaches and the binding role of the UBA evaluation criteria for materials."
+     },
+     {
+      "p": "At EU level, harmonised requirements for materials in contact with drinking water are being introduced step by step. Manufacturers should monitor the transition periods that apply to their materials and products."
+     },
+     {
+      "p": "ESC tracks these developments and briefs clients on their impact on certifications already held or in progress."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "white-paper-german-market-access",
+   "data": {
+    "type": "White Paper",
+    "title": "White paper: a structured route to German market access",
+    "summary": "A framework for Indian manufacturers that takes in certification strategy, product-family planning, budget and go-to-market.",
+    "date": "2026-07-18",
+    "readMinutes": 12,
+    "tags": [
+     "strategy",
+     "white paper",
+     "market access"
+    ],
+    "body": [
+     {
+      "p": "This white paper sets out a four-phase framework: Assess, Prepare, Certify and Enter. It is built on lessons from Indo-German projects in the utility sector."
+     },
+     {
+      "h": "Phase 1 – Assess"
+     },
+     {
+      "p": "Choose the right products for Germany, map the applicable rules and build a business case."
+     },
+     {
+      "h": "Phase 2 – Prepare"
+     },
+     {
+      "p": "Freeze designs, qualify materials, complete the documentation and pre-test."
+     },
+     {
+      "h": "Phase 3 – Certify"
+     },
+     {
+      "p": "Manage the laboratory testing and factory inspection with a single coordinator."
+     },
+     {
+      "h": "Phase 4 – Enter"
+     },
+     {
+      "p": "Localise documentation, build distributor relationships and prepare for tenders."
+     },
+     {
+      "p": "Request the full PDF version through the contact form."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "case-study-brass-ball-valves",
+   "data": {
+    "type": "Success Story",
+    "title": "Case study (illustrative): brass ball valves for German building installations",
+    "summary": "How a mid-sized valve manufacturer could prepare a ball-valve range for certification, with a materials issue resolved before testing.",
+    "date": "2026-06-30",
+    "readMinutes": 5,
+    "tags": [
+     "valves",
+     "case study",
+     "brass"
+    ],
+    "body": [
+     {
+      "p": "Note: this is a representative scenario that shows a typical project flow. It does not describe a specific client."
+     },
+     {
+      "h": "Situation"
+     },
+     {
+      "p": "A manufacturer of brass ball valves (DN 15 to DN 50) wanted to supply a German wholesaler that required DVGW certification."
+     },
+     {
+      "h": "What the gap analysis found"
+     },
+     {
+      "ul": [
+       "The brass alloy in use was not on the UBA list of approved metallic materials.",
+       "The seat-seal compound had no drinking-water evidence.",
+       "The drawings lacked revision control."
+      ]
+     },
+     {
+      "h": "Approach"
+     },
+     {
+      "p": "The manufacturer switched to an approved low-lead brass alloy, qualified a seal compound from an approved supplier and introduced document control. Samples went to the laboratory only after successful in-house pre-tests."
+     },
+     {
+      "h": "Outcome"
+     },
+     {
+      "p": "Testing completed without re-tests, and the factory inspection closed with minor findings only."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "case-study-pe-pipes",
+   "data": {
+    "type": "Success Story",
+    "title": "Case study (illustrative): PE 100 pressure pipes for water distribution",
+    "summary": "A representative pipe-manufacturer project that used an approved compound to shorten the certification route.",
+    "date": "2026-06-02",
+    "readMinutes": 5,
+    "tags": [
+     "pipes",
+     "PE",
+     "case study"
+    ],
+    "body": [
+     {
+      "p": "Note: this is a representative scenario that shows a typical project flow. It does not describe a specific client."
+     },
+     {
+      "h": "Situation"
+     },
+     {
+      "p": "A PE pipe extruder wanted to enter German water distribution projects with PE 100 pipes in the SDR 11 and SDR 17 series."
+     },
+     {
+      "h": "Approach"
+     },
+     {
+      "ul": [
+       "Choose a PE 100 compound with existing approvals",
+       "Select representative dimensions for type testing",
+       "Establish batch traceability and marking",
+       "Prepare factory production control for the initial inspection"
+      ]
+     },
+     {
+      "h": "Outcome"
+     },
+     {
+      "p": "Planning the long-term hydrostatic tests early let the project run in parallel with factory preparation rather than one after the other."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "common-certification-mistakes",
+   "data": {
+    "type": "DVGW Article",
+    "title": "Seven common mistakes that delay DVGW certification",
+    "summary": "Lessons from the field: the avoidable issues that cost manufacturers months.",
+    "date": "2026-05-20",
+    "readMinutes": 6,
+    "tags": [
+     "mistakes",
+     "preparation",
+     "DVGW"
+    ],
+    "body": [
+     {
+      "ul": [
+       "Starting testing before the design is frozen",
+       "Ignoring the hygiene evidence for small wetted parts",
+       "Drawings that don't match the samples",
+       "Grouping product variants poorly",
+       "Changing suppliers mid-process",
+       "Underestimating long-term tests",
+       "Treating the factory audit as a formality"
+      ]
+     },
+     {
+      "p": "Each of these can be avoided with a structured readiness assessment at the start."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "water-meters-mid-and-dvgw",
+   "data": {
+    "type": "Certification Guide",
+    "title": "Water meters: navigating MID approval and DVGW requirements",
+    "summary": "How metrological approval and hygiene certification fit together for water-meter manufacturers.",
+    "date": "2026-04-22",
+    "readMinutes": 6,
+    "tags": [
+     "water meters",
+     "MID",
+     "ISO 4064"
+    ],
+    "body": [
+     {
+      "p": "Water meters sold in the EU for billing must conform to the Measuring Instruments Directive (2014/32/EU), assessed by a notified body against EN ISO 4064 / OIML R 49."
+     },
+     {
+      "p": "German utilities additionally expect evidence of material hygiene and suitability for the German water supply. Planning both routes together avoids duplicate testing."
+     },
+     {
+      "ul": [
+       "Start the MID type examination and the hygiene evidence in parallel",
+       "Use the same samples where the test programmes allow",
+       "Align the quality-system module with the factory inspection"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "dvgw_credits": [
+  {
+   "slug": "water-meter",
+   "data": {
+    "file": "water-meter.jpg",
+    "author": "Boutboul",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:WMBUS_Water_Meter_for_submetering.jpg"
+   }
+  },
+  {
+   "slug": "pipes",
+   "data": {
+    "file": "pipes.jpg",
+    "author": "Frankemann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ductile_cast_iron_pipes.JPG"
+   }
+  },
+  {
+   "slug": "hero-valve",
+   "data": {
+    "file": "hero-valve.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_Closed_Gate-Valve-01.jpg"
+   }
+  },
+  {
+   "slug": "water-treatment",
+   "data": {
+    "file": "water-treatment.jpg",
+    "author": "USEPA Environmental-Protection-Agency",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:The_coagulation_and_filtration_processes_at_a_drinking_water_treatment_plant._(14868618507).jpg"
+   }
+  },
+  {
+   "slug": "fittings",
+   "data": {
+    "file": "fittings.jpg",
+    "author": "Cschirp",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Copper-press-fitting.JPG"
+   }
+  },
+  {
+   "slug": "pumps",
+   "data": {
+    "file": "pumps.jpg",
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bamberg_Wasserwerk_Pumpen_3170227.jpg"
+   }
+  },
+  {
+   "slug": "lab",
+   "data": {
+    "file": "lab.jpg",
+    "author": "EC - JRC, Kathleen James, Ismael López Luque, EK - JRC, CE - JRC",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Water_Laboratory_at_the_Joint_Research_Centre,_Ispra_(P-070349-00-09).jpg"
+   }
+  }
+ ],
+ "esc_news": [
+  {
+   "slug": "iso27001",
+   "data": {
+    "section": "news",
+    "date": "2026-11-20",
+    "title": {
+     "en": "ESC Achieves ISO/IEC 27001:2022 Certification",
+     "de": "ESC erhält ISO/IEC 27001:2022 Zertifizierung"
+    },
+    "label": {
+     "en": "Certification",
+     "de": "Zertifizierung"
+    },
+    "summary": {
+     "en": "ESC Utility Services Pvt. Ltd. is now ISO/IEC 27001:2022 certified, reaffirming our commitment to information security and data protection.",
+     "de": "Die ESC Utility Services Pvt. Ltd. ist nach ISO/IEC 27001:2022 zertifiziert – ein klares Bekenntnis zu Informationssicherheit und Datenschutz."
+    },
+    "image": "assets/ISMS.jpg",
+    "tag": {
+     "en": "News · Certification",
+     "de": "News · Zertifizierung"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-lead\">We are pleased to announce that ESC Utility Services Pvt. Ltd. is now ISO/IEC 27001:2022 certified, reaffirming our commitment to information security, data protection, and operational excellence.</p>\n        <p>This internationally recognized standard confirms that our Information Security Management System (ISMS) meets the most rigorous global benchmarks for safeguarding sensitive client data, intellectual property, and enterprise IT infrastructure.</p>\n        <p>Operating from Technopark Trivandrum in close partnership with ISI Management Consulting GmbH in Düsseldorf, Germany, ESC provides critical business process management and digital transformation services to leading European utility providers. Compliance with ISO/IEC 27001:2022, alongside EU GDPR and German BDSG regulations, guarantees end-to-end security across all service engagements.</p>\n        <div class=\"modal-highlights\">\n          <h4>Key Pillars of Our Certification:</h4>\n          <ul>\n            <li><strong>Data Protection & Privacy:</strong> Comprehensive controls ensuring confidential client utility data is shielded at rest and in transit.</li>\n            <li><strong>Continuous Risk Management:</strong> Proactive threat identification, regular vulnerability assessments, and penetration testing.</li>\n            <li><strong>Governance & Compliance:</strong> Strict alignment with German and European compliance standards for municipal and regional utilities.</li>\n          </ul>\n        </div>",
+     "de": "<p class=\"modal-lead\">Wir freuen uns bekannt zu geben, dass die ESC Utility Services Pvt. Ltd. nach ISO/IEC 27001:2022 zertifiziert wurde – eine Bestätigung unseres kontinuierlichen Engagements für Informationssicherheit, Datenschutz und operative Exzellenz.</p>\n        <p>Dieser international anerkannte Standard bestätigt, dass unser Informationssicherheits-Managementsystem (ISMS) den strengsten globalen Maßstäben zum Schutz sensibler Kundendaten, geistigen Eigentums und betrieblicher IT-Infrastrukturen entspricht.</p>\n        <p>Von unserem Standort im Technopark Trivandrum aus und in enger Partnerschaft mit der ISI Management Consulting GmbH in Düsseldorf bietet ESC kritische Geschäftsprozess- und Digitalisierungsdienstleistungen für führende europäische Versorgungsunternehmen. Die ISO/IEC 27001:2022-Zertifizierung garantiert in Verbindung mit der EU-DSGVO und dem deutschen BDSG lückenlose Sicherheit bei allen Projekten.</p>\n        <div class=\"modal-highlights\">\n          <h4>Wesentliche Säulen unserer Zertifizierung:</h4>\n          <ul>\n            <li><strong>Datenschutz & Privatsphäre:</strong> Ganzheitliche Kontrollmechanismen zum Schutz vertraulicher Versorgerdaten in Ruhe und bei der Übertragung.</li>\n            <li><strong>Kontinuierliches Risikomanagement:</strong> Proaktive Bedrohungserkennung, regelmäßige Schwachstellenanalysen und Penetrationstests.</li>\n            <li><strong>Governance & Compliance:</strong> Strikte Übereinstimmung mit deutschen und europäischen Sicherheitsstandards für Stadtwerke und Regionalversorger.</li>\n          </ul>\n        </div>"
+    },
+    "sample": false
+   }
+  },
+  {
+   "slug": "hackathon",
+   "data": {
+    "section": "news",
+    "date": "2026-11-12",
+    "title": {
+     "en": "ESC Participates in Generative AI & Agentic AI Hackathon",
+     "de": "ESC nimmt am Generative AI & Agentic AI Hackathon teil"
+    },
+    "label": {
+     "en": "Event",
+     "de": "Event"
+    },
+    "summary": {
+     "en": "Our teams showcased innovative AI use cases for real-world business challenges in the utility sector.",
+     "de": "Unsere Teams präsentierten innovative KI-Anwendungsfälle für reale geschäftliche Herausforderungen in der Versorgungswirtschaft."
+    },
+    "image": "assets/news-hackathon.jpg",
+    "tag": {
+     "en": "News · Event",
+     "de": "News · Event"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-lead\">Our engineering and innovation teams showcased cutting-edge AI use cases designed to address real-world business challenges across the utility sector.</p>\n        <p>During the intensive Generative AI & Agentic AI Hackathon, ESC engineers designed and built prototype autonomous agent frameworks capable of orchestrating complex utility clearing, customer communication, and network incident management workflows.</p>\n        <p>Among our top presentations was <em>Community Connect</em>, a hyper-local platform pairing intelligent agent routing with community service discovery to boost local workforce engagement and economic transparency.</p>\n        <div class=\"modal-highlights\">\n          <h4>Innovation Highlights:</h4>\n          <ul>\n            <li><strong>Multi-Agent Coordination:</strong> Autonomous agent pipelines managing parallel data verification tasks.</li>\n            <li><strong>Natural Language Querying:</strong> Real-time conversion of unstructured service requests into structured ERP actions.</li>\n            <li><strong>Utility-Grade Security:</strong> Private vector models with zero data leakage to external providers.</li>\n          </ul>\n        </div>",
+     "de": "<p class=\"modal-lead\">Unsere Entwicklungs- und Innovationsteams präsentierten zukunftsweisende KI-Anwendungsfälle, die gezielt reale betriebliche Herausforderungen im Versorgungssektor lösen.</p>\n        <p>Während des intensiven Generative AI & Agentic AI Hackathons entwickelten ESC-Entwickler autonome Agenten-Frameworks zur Orchestrierung komplexer Abrechnungs-, Kundenkommunikations- und Netzstörungs-Prozesse.</p>\n        <p>Zu den herausragenden Präsentationen gehörte <em>Community Connect</em>, eine Plattform, die intelligentes Agenten-Routing mit lokaler Dienstleister-Vermittlung kombiniert.</p>\n        <div class=\"modal-highlights\">\n          <h4>Innovations-Highlights:</h4>\n          <ul>\n            <li><strong>Multi-Agenten-Koordination:</strong> Autonome Agenten-Pipelines für parallele Datenprüfungen.</li>\n            <li><strong>Verarbeitung natürlicher Sprache:</strong> Echtzeit-Transformation unstrukturierter Anfragen in strukturierte ERP-Aktionen.</li>\n            <li><strong>Unternehmenssicherheit:</strong> Private Vektormodelle ohne Datenabfluss an externe Schnittstellen.</li>\n          </ul>\n        </div>"
+    },
+    "sample": false
+   }
+  },
+  {
+   "slug": "n-digital-transformation",
+   "data": {
+    "section": "news",
+    "date": "2026-11-05",
+    "title": {
+     "en": "Advancing Digital Transformation in the Utility Sector",
+     "de": "Digitale Transformation in der Versorgungswirtschaft voranbringen"
+    },
+    "label": {
+     "en": "Digitalisation",
+     "de": "Digitalisierung"
+    },
+    "summary": {
+     "en": "How structured digitalisation helps utilities modernise processes, data handling and customer service step by step.",
+     "de": "Wie strukturierte Digitalisierung Versorgern hilft, Prozesse, Datenverarbeitung und Kundenservice Schritt für Schritt zu modernisieren."
+    },
+    "image": "assets/service-digitalisation.jpg",
+    "tag": {
+     "en": "News · Digitalisation",
+     "de": "News · Digitalisierung"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">How structured digitalisation helps utilities modernise processes, data handling and customer service step by step.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Wie strukturierte Digitalisierung Versorgern hilft, Prozesse, Datenverarbeitung und Kundenservice Schritt für Schritt zu modernisieren.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "n-indo-german",
+   "data": {
+    "section": "news",
+    "date": "2026-10-30",
+    "title": {
+     "en": "Strengthening Indo-German Business Collaboration",
+     "de": "Deutsch-indische Zusammenarbeit stärken"
+    },
+    "label": {
+     "en": "Partnership",
+     "de": "Partnerschaft"
+    },
+    "summary": {
+     "en": "Close cooperation between our teams in Trivandrum and Germany supports reliable, customer-focused service delivery.",
+     "de": "Die enge Zusammenarbeit unserer Teams in Trivandrum und Deutschland ermöglicht eine verlässliche, kundenorientierte Leistungserbringung."
+    },
+    "image": "assets/team-management.jpg",
+    "tag": {
+     "en": "News · Partnership",
+     "de": "News · Partnerschaft"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">Close cooperation between our teams in Trivandrum and Germany supports reliable, customer-focused service delivery.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Die enge Zusammenarbeit unserer Teams in Trivandrum und Deutschland ermöglicht eine verlässliche, kundenorientierte Leistungserbringung.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "n-automation",
+   "data": {
+    "section": "news",
+    "date": "2026-10-22",
+    "title": {
+     "en": "Enhancing Operational Efficiency Through Automation",
+     "de": "Mehr operative Effizienz durch Automatisierung"
+    },
+    "label": {
+     "en": "Automation",
+     "de": "Automatisierung"
+    },
+    "summary": {
+     "en": "Automating repetitive back-office steps frees teams to focus on exceptions, quality and customer needs.",
+     "de": "Die Automatisierung wiederkehrender Back-Office-Schritte schafft Freiraum für Klärfälle, Qualität und Kundenanliegen."
+    },
+    "image": "assets/case-study-meter-validation.jpg",
+    "tag": {
+     "en": "News · Automation",
+     "de": "News · Automatisierung"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">Automating repetitive back-office steps frees teams to focus on exceptions, quality and customer needs.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Die Automatisierung wiederkehrender Back-Office-Schritte schafft Freiraum für Klärfälle, Qualität und Kundenanliegen.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "n-sap-business-ai",
+   "data": {
+    "section": "news",
+    "date": "2026-10-14",
+    "title": {
+     "en": "Exploring the Future of SAP Business AI",
+     "de": "Die Zukunft von SAP Business AI"
+    },
+    "label": {
+     "en": "SAP",
+     "de": "SAP"
+    },
+    "summary": {
+     "en": "A look at how AI capabilities in the SAP ecosystem can support utility processes from billing to customer service.",
+     "de": "Ein Blick darauf, wie KI-Funktionen im SAP-Umfeld Versorgungsprozesse von der Abrechnung bis zum Kundenservice unterstützen können."
+    },
+    "image": "assets/sap.jpg",
+    "tag": {
+     "en": "News · SAP",
+     "de": "News · SAP"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">A look at how AI capabilities in the SAP ecosystem can support utility processes from billing to customer service.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Ein Blick darauf, wie KI-Funktionen im SAP-Umfeld Versorgungsprozesse von der Abrechnung bis zum Kundenservice unterstützen können.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "n-data-security",
+   "data": {
+    "section": "news",
+    "date": "2026-10-06",
+    "title": {
+     "en": "Data Security in Modern Utility Operations",
+     "de": "Datensicherheit im modernen Versorgerbetrieb"
+    },
+    "label": {
+     "en": "Information Security",
+     "de": "Informationssicherheit"
+    },
+    "summary": {
+     "en": "Why secure handling of customer and network data is essential for utilities and their service partners.",
+     "de": "Warum der sichere Umgang mit Kunden- und Netzdaten für Versorger und ihre Dienstleister unverzichtbar ist."
+    },
+    "image": "assets/case-study-netzwachter.jpg",
+    "tag": {
+     "en": "News · Information Security",
+     "de": "News · Informationssicherheit"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">Why secure handling of customer and network data is essential for utilities and their service partners.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Warum der sichere Umgang mit Kunden- und Netzdaten für Versorger und ihre Dienstleister unverzichtbar ist.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "n-digital-solutions",
+   "data": {
+    "section": "news",
+    "date": "2026-09-29",
+    "title": {
+     "en": "Digital Solutions for Energy, Gas and Water Industries",
+     "de": "Digitale Lösungen für Energie, Gas und Wasser"
+    },
+    "label": {
+     "en": "Industry",
+     "de": "Branche"
+    },
+    "summary": {
+     "en": "An overview of digital tools that support field work, network data and day-to-day operations in utilities.",
+     "de": "Ein Überblick über digitale Werkzeuge für Außendienst, Netzdaten und den täglichen Betrieb von Versorgern."
+    },
+    "image": "assets/case-study-grid-management.jpg",
+    "tag": {
+     "en": "News · Industry",
+     "de": "News · Branche"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">An overview of digital tools that support field work, network data and day-to-day operations in utilities.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Ein Überblick über digitale Werkzeuge für Außendienst, Netzdaten und den täglichen Betrieb von Versorgern.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "n-bpm-innovation",
+   "data": {
+    "section": "news",
+    "date": "2026-09-18",
+    "title": {
+     "en": "Driving Innovation in Business Process Management",
+     "de": "Innovation im Geschäftsprozessmanagement"
+    },
+    "label": {
+     "en": "Business Process Management",
+     "de": "Geschäftsprozessmanagement"
+    },
+    "summary": {
+     "en": "Combining process expertise with new technologies to make business processes faster and more transparent.",
+     "de": "Prozesswissen und neue Technologien verbinden, um Geschäftsprozesse schneller und transparenter zu gestalten."
+    },
+    "image": "assets/case-study-price-forecasting.jpg",
+    "tag": {
+     "en": "News · Business Process Management",
+     "de": "News · Geschäftsprozessmanagement"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">Combining process expertise with new technologies to make business processes faster and more transparent.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Prozesswissen und neue Technologien verbinden, um Geschäftsprozesse schneller und transparenter zu gestalten.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "n-tech-trends",
+   "data": {
+    "section": "news",
+    "date": "2026-09-09",
+    "title": {
+     "en": "Emerging Technology Trends in the European Utility Market",
+     "de": "Technologietrends im europäischen Versorgungsmarkt"
+    },
+    "label": {
+     "en": "Market Trends",
+     "de": "Markttrends"
+    },
+    "summary": {
+     "en": "From smart metering to digital twins: technology developments shaping the European utility market.",
+     "de": "Von Smart Metering bis zum digitalen Zwilling: Entwicklungen, die den europäischen Versorgungsmarkt prägen."
+    },
+    "image": "assets/case-study-digital-twin.jpg",
+    "tag": {
+     "en": "News · Market Trends",
+     "de": "News · Markttrends"
+    },
+    "author": {
+     "en": "",
+     "de": ""
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">From smart metering to digital twins: technology developments shaping the European utility market.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Von Smart Metering bis zum digitalen Zwilling: Entwicklungen, die den europäischen Versorgungsmarkt prägen.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "i-learning-german",
+   "data": {
+    "section": "insights",
+    "date": "2026-11-18",
+    "title": {
+     "en": "My Experience Learning German at ESC",
+     "de": "Meine Erfahrungen beim Deutschlernen bei ESC"
+    },
+    "label": {
+     "en": "Learning",
+     "de": "Lernen"
+    },
+    "summary": {
+     "en": "A personal look at starting German classes alongside daily work, and what helped most along the way.",
+     "de": "Ein persönlicher Blick auf den Start in den Deutschkurs neben der täglichen Arbeit – und was dabei am meisten geholfen hat."
+    },
+    "image": "assets/careers-german-class.jpg",
+    "tag": {
+     "en": "Company Insights · Learning",
+     "de": "Company Insights · Lernen"
+    },
+    "author": {
+     "en": "Sample author",
+     "de": "Beispielautor"
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">A personal look at starting German classes alongside daily work, and what helped most along the way.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Ein persönlicher Blick auf den Start in den Deutschkurs neben der täglichen Arbeit – und was dabei am meisten geholfen hat.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "i-indo-german-teams",
+   "data": {
+    "section": "insights",
+    "date": "2026-11-10",
+    "title": {
+     "en": "Lessons from Working with Indo-German Teams",
+     "de": "Erkenntnisse aus der Arbeit in deutsch-indischen Teams"
+    },
+    "label": {
+     "en": "Collaboration",
+     "de": "Zusammenarbeit"
+    },
+    "summary": {
+     "en": "Practical lessons on communication, planning and feedback when working across cultures and time zones.",
+     "de": "Praktische Erkenntnisse zu Kommunikation, Planung und Feedback in der Zusammenarbeit über Kulturen und Zeitzonen hinweg."
+    },
+    "image": "assets/careers-culture.jpg",
+    "tag": {
+     "en": "Company Insights · Collaboration",
+     "de": "Company Insights · Zusammenarbeit"
+    },
+    "author": {
+     "en": "Sample author",
+     "de": "Beispielautor"
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">Practical lessons on communication, planning and feedback when working across cultures and time zones.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Praktische Erkenntnisse zu Kommunikation, Planung und Feedback in der Zusammenarbeit über Kulturen und Zeitzonen hinweg.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "i-automation-tasks",
+   "data": {
+    "section": "insights",
+    "date": "2026-11-03",
+    "title": {
+     "en": "Simplifying Everyday Tasks Through Automation",
+     "de": "Alltägliche Aufgaben durch Automatisierung vereinfachen"
+    },
+    "label": {
+     "en": "Automation",
+     "de": "Automatisierung"
+    },
+    "summary": {
+     "en": "Small scripts and workflow tools that remove repetitive steps from everyday work.",
+     "de": "Kleine Skripte und Workflow-Werkzeuge, die wiederkehrende Schritte aus der täglichen Arbeit entfernen."
+    },
+    "image": "assets/rd-intelligent-doc-ai.jpg",
+    "tag": {
+     "en": "Company Insights · Automation",
+     "de": "Company Insights · Automatisierung"
+    },
+    "author": {
+     "en": "Sample author",
+     "de": "Beispielautor"
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">Small scripts and workflow tools that remove repetitive steps from everyday work.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Kleine Skripte und Workflow-Werkzeuge, die wiederkehrende Schritte aus der täglichen Arbeit entfernen.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "sap-ai",
+   "data": {
+    "section": "insights",
+    "date": "2026-10-28",
+    "title": {
+     "en": "Integrating AI into SAP Business Workflows",
+     "de": "Integration von KI in SAP-Geschäftsprozesse"
+    },
+    "label": {
+     "en": "SAP & AI",
+     "de": "SAP & KI"
+    },
+    "summary": {
+     "en": "A practical look at how AI can enhance SAP processes, enabling faster, smarter and more efficient operations.",
+     "de": "Ein praxisnaher Einblick, wie KI SAP-Prozesse erweitert und schnellere, intelligentere sowie effizientere Abläufe ermöglicht."
+    },
+    "image": "assets/blog-sap-ai.jpg",
+    "tag": {
+     "en": "Company Insights · SAP & AI",
+     "de": "Company Insights · SAP & KI"
+    },
+    "author": {
+     "en": "Author to be added",
+     "de": "Autor wird ergänzt"
+    },
+    "body": {
+     "en": "<p class=\"modal-lead\">A practical look at how AI can enhance SAP processes, enabling faster, smarter, and more efficient operations for modern utility companies.</p>\n        <p>Enterprise systems like SAP IS-U manage immense volumes of meter readings, billing runs, and tariff modifications. By integrating intelligent algorithmic pre-validation and natural-language copilot agents, utilities can drastically reduce exception queues.</p>\n        <p>At ESC, our SAP specialists bridge classical ABAP and integration architectures with cutting-edge machine learning services, empowering European municipal utilities (Stadtwerke) to process high volumes with up to 99.8% first-pass accuracy.</p>\n        <div class=\"modal-highlights\">\n          <h4>Core Benefits:</h4>\n          <ul>\n            <li><strong>Automated Plausibility Checks:</strong> Anomaly detection flagging incorrect meter reads before billing runs occur.</li>\n            <li><strong>Clearing Acceleration:</strong> Sub-24h turnaround times on complex market communication exceptions.</li>\n            <li><strong>Seamless Compatibility:</strong> Zero disruption to legacy SAP data models and enterprise governance.</li>\n          </ul>\n        </div>",
+     "de": "<p class=\"modal-lead\">Ein praxisnaher Einblick, wie künstliche Intelligenz SAP-Prozesse erweitert und schnellere, intelligentere sowie fehlerfreie Abläufe ermöglicht.</p>\n        <p>Unternehmenssysteme wie SAP IS-U bewältigen enorme Mengen an Zählerständen, Abrechnungsläufen und Tarifanpassungen. Durch die Integration intelligenter algorithmischer Vorprüfungen und KI-gestützter Copilot-Agenten können Versorger manuelle Klärfalllisten drastisch reduzieren.</p>\n        <p>Bei ESC verknüpfen unsere SAP-Spezialisten klassische ABAP- und Integrationsarchitekturen mit modernen Machine-Learning-Diensten, um Stadtwerken eine First-Pass-Genauigkeit von bis zu 99,8 % zu ermöglichen.</p>\n        <div class=\"modal-highlights\">\n          <h4>Zentrale Vorteile:</h4>\n          <ul>\n            <li><strong>Automatisierte Plausibilitätsprüfungen:</strong> Anomalieerkennung meldet unplausible Zählerwerte vor dem Rechnungslauf.</li>\n            <li><strong>Schnellere Klärfallbearbeitung:</strong> Bearbeitungszeiten unter 24 Stunden bei komplexen Marktkommunikations-Fällen.</li>\n            <li><strong>Nahtlose Kompatibilität:</strong> Keine Störung bestehender SAP-Datenmodelle und Sicherheitsrichtlinien.</li>\n          </ul>\n        </div>"
+    },
+    "sample": false
+   }
+  },
+  {
+   "slug": "i-genai-start",
+   "data": {
+    "section": "insights",
+    "date": "2026-10-21",
+    "title": {
+     "en": "Getting Started with Generative AI",
+     "de": "Einstieg in die generative KI"
+    },
+    "label": {
+     "en": "Generative AI",
+     "de": "Generative KI"
+    },
+    "summary": {
+     "en": "A beginner-friendly introduction to prompts, use cases and responsible use of generative AI tools.",
+     "de": "Eine einsteigerfreundliche Einführung in Prompts, Anwendungsfälle und den verantwortungsvollen Einsatz generativer KI."
+    },
+    "image": "assets/careers-ai-tech.jpg",
+    "tag": {
+     "en": "Company Insights · Generative AI",
+     "de": "Company Insights · Generative KI"
+    },
+    "author": {
+     "en": "Sample author",
+     "de": "Beispielautor"
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">A beginner-friendly introduction to prompts, use cases and responsible use of generative AI tools.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Eine einsteigerfreundliche Einführung in Prompts, Anwendungsfälle und den verantwortungsvollen Einsatz generativer KI.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "ai-utilities",
+   "data": {
+    "section": "insights",
+    "date": "2026-10-15",
+    "title": {
+     "en": "How AI Is Transforming Utility Operations",
+     "de": "Wie KI den Versorgerbetrieb transformiert"
+    },
+    "label": {
+     "en": "AI & Automation",
+     "de": "KI & Automatisierung"
+    },
+    "summary": {
+     "en": "Explore how AI can automate tasks, improve decision-making and create greater efficiency in Energy, Gas and Water operations.",
+     "de": "Erfahren Sie, wie KI Aufgaben automatisiert, Entscheidungsfindungen verbessert und Effizienz in Strom-, Gas- und Wasserbetrieben steigert."
+    },
+    "image": "assets/blog-ai-utilities.jpg",
+    "tag": {
+     "en": "Company Insights · AI & Automation",
+     "de": "Company Insights · KI & Automatisierung"
+    },
+    "author": {
+     "en": "Author to be added",
+     "de": "Autor wird ergänzt"
+    },
+    "body": {
+     "en": "<p class=\"modal-lead\">Explore how artificial intelligence can automate tasks, improve operational decision-making, and create greater efficiency across Energy, Gas, and Water operations.</p>\n        <p>The energy transition and regulatory market clearing requirements demand unprecedented agility from utility operators. Autonomous telemetry inspection, predictive pipe maintenance, and intelligent document digitization are transforming municipal service delivery.</p>\n        <p>From converting millions of legacy paper grid plans into GIS-compatible spatial digital twins to conversational assistants querying live water network telemetry, applied AI is providing utilities with the tools needed to remain resilient and sustainable.</p>\n        <div class=\"modal-highlights\">\n          <h4>Key Transformation Areas:</h4>\n          <ul>\n            <li><strong>Grid Digital Twins:</strong> Converting physical network schemas into high-accuracy GIS vector layers.</li>\n            <li><strong>Predictive Maintenance:</strong> Sensor telemetry alerting field engineers before leaks or outages escalate.</li>\n            <li><strong>Intelligent Document AI (IDA):</strong> Instant semantic document retrieval with pinpoint citations across millions of technical pages.</li>\n          </ul>\n        </div>",
+     "de": "<p class=\"modal-lead\">Erfahren Sie, wie künstliche Intelligenz operative Aufgaben automatisiert, Entscheidungsfindungen präzisiert und Effizienz in Strom-, Gas- und Wasserbetrieben steigert.</p>\n        <p>Die Energiewende und regulatorische Marktanforderungen verlangen von Versorgungsunternehmen beispiellose Agilität. Autonome Telemetrieanalysen, vorausschauende Netzwartung und intelligente Dokumentendigitalisierung revolutionieren kommunale Dienstleistungen.</p>\n        <p>Von der Vektorisierung historischer Papier-Leitungspläne in GIS-fähige digitale Zwillinge bis hin zu Sprachassistenten für Rohrnetzdaten liefert angewandte KI Versorgern die Werkzeuge für zukunftssichere Infrastrukturen.</p>\n        <div class=\"modal-highlights\">\n          <h4>Schwerpunkte der Transformation:</h4>\n          <ul>\n            <li><strong>Digitale Netz-Zwillinge:</strong> Umwandlung physischer Pläne in hochpräzise GIS-Vektorebenen.</li>\n            <li><strong>Präventive Instandhaltung:</strong> Frühzeitige Sensorwarnungen vor Leckagen oder Ausfällen.</li>\n            <li><strong>Intelligent Document AI (IDA):</strong> Semantische Volltextsuche mit exakten Seitenzitaten über Millionen technische Seiten.</li>\n          </ul>\n        </div>"
+    },
+    "sample": false
+   }
+  },
+  {
+   "slug": "i-clean-code",
+   "data": {
+    "section": "insights",
+    "date": "2026-10-07",
+    "title": {
+     "en": "Best Practices for Writing Clean and Maintainable Code",
+     "de": "Best Practices für sauberen, wartbaren Code"
+    },
+    "label": {
+     "en": "Software Development",
+     "de": "Softwareentwicklung"
+    },
+    "summary": {
+     "en": "Naming, small functions, reviews and tests: habits that keep code easy to read and change.",
+     "de": "Benennung, kleine Funktionen, Reviews und Tests: Gewohnheiten, die Code lesbar und änderbar halten."
+    },
+    "image": "assets/service-appdev.jpg",
+    "tag": {
+     "en": "Company Insights · Software Development",
+     "de": "Company Insights · Softwareentwicklung"
+    },
+    "author": {
+     "en": "Sample author",
+     "de": "Beispielautor"
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">Naming, small functions, reviews and tests: habits that keep code easy to read and change.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Benennung, kleine Funktionen, Reviews und Tests: Gewohnheiten, die Code lesbar und änderbar halten.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "i-idea-to-software",
+   "data": {
+    "section": "insights",
+    "date": "2026-09-30",
+    "title": {
+     "en": "From an Idea to a Working Software Solution",
+     "de": "Von der Idee zur funktionierenden Softwarelösung"
+    },
+    "label": {
+     "en": "Innovation",
+     "de": "Innovation"
+    },
+    "summary": {
+     "en": "The steps from a first idea to a working prototype: scoping, feedback and iterating quickly.",
+     "de": "Die Schritte von der ersten Idee zum funktionierenden Prototyp: Umfang festlegen, Feedback einholen, schnell iterieren."
+    },
+    "image": "assets/rd-community-connect.jpg",
+    "tag": {
+     "en": "Company Insights · Innovation",
+     "de": "Company Insights · Innovation"
+    },
+    "author": {
+     "en": "Sample author",
+     "de": "Beispielautor"
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">The steps from a first idea to a working prototype: scoping, feedback and iterating quickly.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Die Schritte von der ersten Idee zum funktionierenden Prototyp: Umfang festlegen, Feedback einholen, schnell iterieren.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "i-continuous-learning",
+   "data": {
+    "section": "insights",
+    "date": "2026-09-22",
+    "title": {
+     "en": "Building a Culture of Continuous Learning",
+     "de": "Eine Kultur des kontinuierlichen Lernens aufbauen"
+    },
+    "label": {
+     "en": "Professional Development",
+     "de": "Weiterentwicklung"
+    },
+    "summary": {
+     "en": "How sharing knowledge, mentoring and regular learning time help teams grow together.",
+     "de": "Wie Wissensaustausch, Mentoring und feste Lernzeiten Teams gemeinsam wachsen lassen."
+    },
+    "image": "assets/careers-hero.jpg",
+    "tag": {
+     "en": "Company Insights · Professional Development",
+     "de": "Company Insights · Weiterentwicklung"
+    },
+    "author": {
+     "en": "Sample author",
+     "de": "Beispielautor"
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">How sharing knowledge, mentoring and regular learning time help teams grow together.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Wie Wissensaustausch, Mentoring und feste Lernzeiten Teams gemeinsam wachsen lassen.</p>"
+    },
+    "sample": true
+   }
+  },
+  {
+   "slug": "i-cybersecurity-habits",
+   "data": {
+    "section": "insights",
+    "date": "2026-09-12",
+    "title": {
+     "en": "Cybersecurity Habits Every IT Professional Should Follow",
+     "de": "Sicherheitsgewohnheiten für IT-Fachkräfte"
+    },
+    "label": {
+     "en": "Cybersecurity",
+     "de": "Cybersicherheit"
+    },
+    "summary": {
+     "en": "Simple daily habits – from strong passwords to spotting phishing – that protect people and data.",
+     "de": "Einfache tägliche Gewohnheiten – von starken Passwörtern bis zum Erkennen von Phishing –, die Menschen und Daten schützen."
+    },
+    "image": "assets/loc-office-workspace.jpg",
+    "tag": {
+     "en": "Company Insights · Cybersecurity",
+     "de": "Company Insights · Cybersicherheit"
+    },
+    "author": {
+     "en": "Sample author",
+     "de": "Beispielautor"
+    },
+    "body": {
+     "en": "<p class=\"modal-sample-note\"><strong>Sample article.</strong> This is placeholder content to show the page layout. It will be replaced with the final article.</p><p class=\"modal-lead\">Simple daily habits – from strong passwords to spotting phishing – that protect people and data.</p>",
+     "de": "<p class=\"modal-sample-note\"><strong>Beispielartikel.</strong> Dies ist ein Platzhalter, der das Seitenlayout zeigt. Er wird durch den endgültigen Artikel ersetzt.</p><p class=\"modal-lead\">Einfache tägliche Gewohnheiten – von starken Passwörtern bis zum Erkennen von Phishing –, die Menschen und Daten schützen.</p>"
+    },
+    "sample": true
+   }
+  }
+ ],
+ "esc_rd_projects": [
+  {
+   "slug": "stadtwerke-assistant",
+   "data": {
+    "date": "",
+    "thumb": "assets/rd-stadtwerke-assistant.jpg",
+    "img": "assets/rd-stadtwerke-assistant@2x.jpg",
+    "title": {
+     "en": "Stadtwerke X Smart Assistant",
+     "de": "Stadtwerke X Smart Assistant"
+    },
+    "cat": {
+     "en": "DEPLOYED · GERMANY",
+     "de": "IM EINSATZ · DEUTSCHLAND"
+    },
+    "desc": {
+     "en": "A natural language assistant for water and gas infrastructure in Germany. Users can ask questions by voice or text and receive answers, map visualizations and downloadable spreadsheets.",
+     "de": "Ein Sprachassistent für Wasser- und Gasinfrastruktur in Deutschland. Fragen per Sprache oder Text liefern Antworten, Kartenvisualisierungen und herunterladbare Tabellen."
+    },
+    "features": {
+     "en": [
+      "Voice & Text Input",
+      "GIS Map Layers",
+      "Spreadsheet Export",
+      "Telemetry Dashboard"
+     ],
+     "de": [
+      "Sprach- & Texteingabe",
+      "GIS-Kartenebenen",
+      "Tabellen-Export",
+      "Telemetrie-Dashboard"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "community-connect",
+   "data": {
+    "date": "",
+    "thumb": "assets/rd-community-connect.jpg",
+    "img": "assets/rd-community-connect@2x.jpg",
+    "title": {
+     "en": "Community Connect — AI for Society",
+     "de": "Community Connect — KI für die Gesellschaft"
+    },
+    "cat": {
+     "en": "HACKATHON · AGENTIC AI",
+     "de": "HACKATHON · AGENTIC AI"
+    },
+    "desc": {
+     "en": "An AI-powered platform developed during a Generative AI and Agentic AI Hackathon to connect local community members with skilled household workers nearby.",
+     "de": "Eine KI-Plattform, entstanden auf einem Generative-AI- und Agentic-AI-Hackathon, die lokale Gemeindemitglieder mit qualifizierten Haushaltskräften in der Nähe verbindet."
+    },
+    "features": {
+     "en": [
+      "Agentic Workflows",
+      "Community Matching",
+      "Worker Discovery",
+      "Impact Analytics"
+     ],
+     "de": [
+      "Agenten-Workflows",
+      "Community-Matching",
+      "Fachkräfte-Suche",
+      "Wirkungsanalysen"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ida-document-ai",
+   "data": {
+    "date": "",
+    "thumb": "assets/rd-intelligent-doc-ai.jpg",
+    "img": "assets/rd-intelligent-doc-ai@2x.jpg",
+    "title": {
+     "en": "IDA — Intelligent Document AI",
+     "de": "IDA — Intelligente Dokumenten-KI"
+    },
+    "cat": {
+     "en": "INTERNAL PLATFORM · RAG ENGINE",
+     "de": "INTERNE PLATTFORM · RAG ENGINE"
+    },
+    "desc": {
+     "en": "An internal AI platform that lets employees upload company documents, including PDFs, Word files and scanned images, and retrieve information through natural language queries with precise source references.",
+     "de": "Eine interne KI-Plattform, auf die Mitarbeitende Unternehmensdokumente wie PDFs, Word-Dateien und Scans hochladen und Informationen per natürlicher Sprache mit exakten Quellenangaben abrufen."
+    },
+    "features": {
+     "en": [
+      "Multi-Format Ingestion",
+      "Vector Search (RAG)",
+      "Exact Page Citations",
+      "Private Enterprise Corpus"
+     ],
+     "de": [
+      "Multi-Format-Erfassung",
+      "Vektorsuche (RAG)",
+      "Exakte Seitenzitate",
+      "Privater Unternehmenskorpus"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "utility-bill-processing",
+   "data": {
+    "date": "",
+    "thumb": "assets/rd-utility-bill-processing.jpg",
+    "img": "assets/rd-utility-bill-processing.jpg",
+    "title": {
+     "en": "Agentic Automation: Utility Bill Processing",
+     "de": "Agentische Automatisierung: Verarbeitung von Versorgerrechnungen"
+    },
+    "cat": {
+     "en": "INTELLIGENT AUTOMATION & AI",
+     "de": "INTELLIGENTE AUTOMATISIERUNG & KI"
+    },
+    "desc": {
+     "en": "An intelligent document processing solution developed using UiPath Document Understanding to automatically extract relevant information from PDF utility bills, reducing manual data entry and improving data accuracy.",
+     "de": "Eine intelligente Dokumentenverarbeitung auf Basis von UiPath Document Understanding, die relevante Informationen automatisch aus Versorgerrechnungen im PDF-Format extrahiert – für weniger manuelle Dateneingabe und eine höhere Datengenauigkeit."
+    },
+    "features": {
+     "en": [
+      "AI-Powered Document Processing",
+      "Automated Data Extraction",
+      "Document Classification",
+      "UiPath Autopilot-Assisted Optimization"
+     ],
+     "de": [
+      "KI-gestützte Dokumentenverarbeitung",
+      "Automatisierte Datenextraktion",
+      "Dokumentenklassifizierung",
+      "Optimierung mit UiPath Autopilot"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "grid-stoerungsmanager",
+   "data": {
+    "date": "",
+    "thumb": "assets/case-study-grid-management.jpg",
+    "img": "assets/case-study-grid-management.jpg",
+    "title": {
+     "en": "Smart Grid-Störungsmanager",
+     "de": "Smart Grid-Störungsmanager"
+    },
+    "cat": {
+     "en": "AI-POWERED GRID MANAGEMENT",
+     "de": "KI-GESTÜTZTES NETZMANAGEMENT"
+    },
+    "desc": {
+     "en": "An intelligent grid incident resolution assistant designed to analyse technical alarms, identify potential causes, recommend repair procedures and assist utility operators with incident documentation.",
+     "de": "Ein intelligenter Assistent zur Behebung von Netzstörungen, der technische Alarme analysiert, mögliche Ursachen identifiziert, Reparaturmaßnahmen empfiehlt und Netzbetreiber bei der Störungsdokumentation unterstützt."
+    },
+    "features": {
+     "en": [
+      "Intelligent Alarm Grouping",
+      "Root Cause Analysis",
+      "Repair & Safety Recommendations",
+      "Automated Incident Reporting"
+     ],
+     "de": [
+      "Intelligente Alarmgruppierung",
+      "Ursachenanalyse",
+      "Reparatur- & Sicherheitsempfehlungen",
+      "Automatisierte Störungsberichte"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "zaehlerstandverwaltung",
+   "data": {
+    "date": "",
+    "thumb": "assets/case-study-smart-meter.jpg",
+    "img": "assets/case-study-smart-meter.jpg",
+    "title": {
+     "en": "Zählerstandverwaltung",
+     "de": "Zählerstandverwaltung"
+    },
+    "cat": {
+     "en": "AI-ENABLED METER READING & BILLING",
+     "de": "KI-GESTÜTZTE ZÄHLERABLESUNG & ABRECHNUNG"
+    },
+    "desc": {
+     "en": "A mobile-friendly utility platform designed to improve meter reading accuracy and billing transparency through AI-powered image recognition, automated validation and intelligent billing assistance.",
+     "de": "Eine mobilfreundliche Plattform für Versorger, die mit KI-gestützter Bilderkennung, automatischer Validierung und intelligenter Abrechnungsunterstützung die Genauigkeit der Zählerablesung und die Transparenz der Abrechnung verbessert."
+    },
+    "features": {
+     "en": [
+      "Photo-Based Meter Reading",
+      "Intelligent Anomaly Detection",
+      "AI Billing Assistant",
+      "Offline Data Collection"
+     ],
+     "de": [
+      "Fotobasierte Zählerablesung",
+      "Intelligente Anomalieerkennung",
+      "KI-Abrechnungsassistent",
+      "Offline-Datenerfassung"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "netzwaechter-ai",
+   "data": {
+    "date": "",
+    "thumb": "assets/case-study-netzwachter.jpg",
+    "img": "assets/case-study-netzwachter.jpg",
+    "title": {
+     "en": "NetzWächter AI",
+     "de": "NetzWächter AI"
+    },
+    "cat": {
+     "en": "PREDICTIVE ANALYTICS & DIGITAL TWINS",
+     "de": "PREDICTIVE ANALYTICS & DIGITALE ZWILLINGE"
+    },
+    "desc": {
+     "en": "An AI-driven grid monitoring solution designed to identify potential network failures, classify incidents and support predictive maintenance using machine learning and digital twin technology.",
+     "de": "Eine KI-gestützte Netzüberwachung, die mithilfe von maschinellem Lernen und Digital-Twin-Technologie potenzielle Netzausfälle erkennt, Störungen klassifiziert und die vorausschauende Wartung unterstützt."
+    },
+    "features": {
+     "en": [
+      "Predictive Failure Detection",
+      "Intelligent Incident Classification",
+      "Digital Twin Simulation",
+      "Proactive Maintenance Support"
+     ],
+     "de": [
+      "Vorausschauende Ausfallerkennung",
+      "Intelligente Störungsklassifizierung",
+      "Digital-Twin-Simulation",
+      "Unterstützung proaktiver Wartung"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "price-forecasting",
+   "data": {
+    "date": "",
+    "thumb": "assets/case-study-price-forecasting.jpg",
+    "img": "assets/case-study-price-forecasting.jpg",
+    "title": {
+     "en": "Electricity Price Forecasting",
+     "de": "Strompreisprognose"
+    },
+    "cat": {
+     "en": "MACHINE LEARNING & PREDICTIVE ANALYTICS",
+     "de": "MASCHINELLES LERNEN & PREDICTIVE ANALYTICS"
+    },
+    "desc": {
+     "en": "An automated forecasting system for the German-Luxembourg electricity market that generates day-ahead electricity price predictions using market data, feature engineering and machine learning.",
+     "de": "Ein automatisiertes Prognosesystem für den deutsch-luxemburgischen Strommarkt, das mithilfe von Marktdaten, Feature Engineering und maschinellem Lernen Day-Ahead-Strompreisprognosen erstellt."
+    },
+    "features": {
+     "en": [
+      "96 Daily Price Predictions",
+      "Automated ENTSO-E Data Collection",
+      "Intelligent Data Correction",
+      "Power BI Visualization"
+     ],
+     "de": [
+      "96 tägliche Preisprognosen",
+      "Automatisierte ENTSO-E-Datenerfassung",
+      "Intelligente Datenkorrektur",
+      "Visualisierung mit Power BI"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "smart-meter-portal",
+   "data": {
+    "date": "",
+    "thumb": "assets/rd-customer-portal.jpg",
+    "img": "assets/rd-customer-portal.jpg",
+    "title": {
+     "en": "Smart Meter Reading & Customer Portal",
+     "de": "Smarte Zählerablesung & Kundenportal"
+    },
+    "cat": {
+     "en": "AI-POWERED UTILITY CUSTOMER SOLUTIONS",
+     "de": "KI-GESTÜTZTE KUNDENLÖSUNGEN FÜR VERSORGER"
+    },
+    "desc": {
+     "en": "A digital self-service platform that enables utility customers to submit meter readings, monitor consumption patterns and access AI-powered billing assistance.",
+     "de": "Eine digitale Self-Service-Plattform, über die Kundinnen und Kunden von Versorgern Zählerstände übermitteln, ihr Verbrauchsverhalten verfolgen und KI-gestützte Hilfe zur Abrechnung nutzen können."
+    },
+    "features": {
+     "en": [
+      "OCR-Based Meter Reading",
+      "Consumption Analytics",
+      "AI Customer Support",
+      "Centralized Administration"
+     ],
+     "de": [
+      "OCR-basierte Zählerablesung",
+      "Verbrauchsanalysen",
+      "KI-Kundensupport",
+      "Zentrale Verwaltung"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "spatial-digital-twins",
+   "data": {
+    "date": "",
+    "thumb": "assets/case-study-digital-twin.jpg",
+    "img": "assets/case-study-digital-twin.jpg",
+    "title": {
+     "en": "Spatial Digital Twins",
+     "de": "Räumliche digitale Zwillinge"
+    },
+    "cat": {
+     "en": "GIS & INFRASTRUCTURE INTELLIGENCE",
+     "de": "GIS & INFRASTRUKTUR-INTELLIGENZ"
+    },
+    "desc": {
+     "en": "A spatial mapping solution designed to identify missing grid assets, calculate real-world routes and estimate cable installation distances, supporting infrastructure planning.",
+     "de": "Eine räumliche Kartierungslösung, die fehlende Netzanlagen identifiziert, reale Routen berechnet und Kabelverlegedistanzen schätzt – zur Unterstützung der Infrastrukturplanung."
+    },
+    "features": {
+     "en": [
+      "Automated Missing Asset Mapping",
+      "GIS-Based Visualization",
+      "Intelligent Route Calculation",
+      "Cable Distance Estimation"
+     ],
+     "de": [
+      "Automatische Kartierung fehlender Anlagen",
+      "GIS-basierte Visualisierung",
+      "Intelligente Routenberechnung",
+      "Schätzung von Kabeldistanzen"
+     ]
+    }
+   }
+  }
+ ],
+ "esc_case_studies": [
+  {
+   "slug": "it-service-app",
+   "data": {
+    "date": "",
+    "num": "01",
+    "thumb": "assets/service-appdev.jpg",
+    "img": "assets/service-appdev.jpg",
+    "cat": {
+     "en": "Internal Innovation",
+     "de": "Interne Innovation"
+    },
+    "title": {
+     "en": "IT-Service App",
+     "de": "IT-Service-App"
+    },
+    "sub": {
+     "en": "Internal IT service management",
+     "de": "Internes IT-Service-Management"
+    },
+    "desc": {
+     "en": "A Power Apps solution for IT service requests, access permissions, ticket management and reporting, now being transitioned into ESC's internal IT service management solution.",
+     "de": "Eine Power-Apps-Lösung für IT-Serviceanfragen, Zugriffsberechtigungen, Ticketverwaltung und Reporting, die nun zur internen IT-Service-Management-Lösung von ESC weiterentwickelt wird."
+    },
+    "tech": [
+     "Power Apps",
+     "Azure AD"
+    ],
+    "challenge": {
+     "en": "IT service requests, access permissions, tickets and reporting needed to be handled in a simpler, more structured way within the company.",
+     "de": "IT-Serviceanfragen, Zugriffsberechtigungen, Tickets und Reporting sollten im Unternehmen einfacher und strukturierter abgewickelt werden."
+    },
+    "solution": {
+     "en": "A Power Apps application, integrated with Azure AD, that brings service requests, access permissions, ticket management and reporting together. Rather than being taken forward primarily as a solution for external partners, it is being transitioned into an internal company solution for IT service management.",
+     "de": "Eine Power-Apps-Anwendung mit Azure-AD-Anbindung, die Serviceanfragen, Zugriffsberechtigungen, Ticketverwaltung und Reporting zusammenführt. Statt vorrangig als Lösung für externe Partner weitergeführt zu werden, wird sie zu einer internen Unternehmenslösung für das IT-Service-Management umgestellt."
+    },
+    "features": {
+     "en": [
+      "IT service requests",
+      "Access permission requests",
+      "Ticket management",
+      "Reporting"
+     ],
+     "de": [
+      "IT-Serviceanfragen",
+      "Anfragen für Zugriffsberechtigungen",
+      "Ticketverwaltung",
+      "Reporting"
+     ]
+    },
+    "benefits": {
+     "en": "Simpler handling of everyday internal IT requests and a clearer overview of tickets and reports.",
+     "de": "Einfachere Bearbeitung alltäglicher interner IT-Anfragen und ein klarerer Überblick über Tickets und Berichte."
+    },
+    "status": {
+     "en": "Transitioning to internal use",
+     "de": "Umstellung auf interne Nutzung"
+    }
+   }
+  },
+  {
+   "slug": "hcm-rpa",
+   "data": {
+    "date": "",
+    "num": "02",
+    "thumb": "assets/career-team-reference.jpg",
+    "img": "assets/career-team-reference.jpg",
+    "cat": {
+     "en": "Client Solution",
+     "de": "Kundenlösung"
+    },
+    "title": {
+     "en": "HCM Implementation",
+     "de": "HCM-Implementierung"
+    },
+    "sub": {
+     "en": "RPA Optimization",
+     "de": "RPA-Optimierung"
+    },
+    "desc": {
+     "en": "Optimization and troubleshooting of existing HR automation workflows for a US-based client through international collaboration.",
+     "de": "Optimierung und Fehlerbehebung bestehender HR-Automatisierungsabläufe für einen Kunden in den USA in internationaler Zusammenarbeit."
+    },
+    "tech": [
+     "UiPath",
+     "RPA",
+     "UiPath Orchestrator"
+    ],
+    "challenge": {
+     "en": "Existing HR automation workflows for a US-based client needed optimization and troubleshooting.",
+     "de": "Bestehende HR-Automatisierungsabläufe eines Kunden in den USA mussten optimiert und Fehler behoben werden."
+    },
+    "solution": {
+     "en": "Our team analysed, optimized and troubleshot the UiPath workflows, managed through UiPath Orchestrator, working together across countries.",
+     "de": "Unser Team hat die UiPath-Workflows, gesteuert über UiPath Orchestrator, länderübergreifend analysiert, optimiert und Fehler behoben."
+    },
+    "features": {
+     "en": [
+      "Workflow optimization",
+      "Troubleshooting of existing bots",
+      "Orchestrator-based management",
+      "International collaboration"
+     ],
+     "de": [
+      "Workflow-Optimierung",
+      "Fehlerbehebung bestehender Bots",
+      "Steuerung über Orchestrator",
+      "Internationale Zusammenarbeit"
+     ]
+    },
+    "benefits": {
+     "en": "More reliable HR automation workflows for the client.",
+     "de": "Zuverlässigere HR-Automatisierungsabläufe für den Kunden."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  },
+  {
+   "slug": "bi-global-reporting",
+   "data": {
+    "date": "",
+    "num": "03",
+    "thumb": "assets/case-study-price-forecasting.jpg",
+    "img": "assets/case-study-price-forecasting.jpg",
+    "cat": {
+     "en": "Client Solution",
+     "de": "Kundenlösung"
+    },
+    "title": {
+     "en": "BI Support",
+     "de": "BI-Support"
+    },
+    "sub": {
+     "en": "Global Reporting",
+     "de": "Globales Reporting"
+    },
+    "desc": {
+     "en": "Power BI dashboards that consolidate global sales and employee performance data, supporting informed business decisions and secure reporting.",
+     "de": "Power-BI-Dashboards, die globale Vertriebs- und Mitarbeiterleistungsdaten bündeln und fundierte Entscheidungen sowie sicheres Reporting unterstützen."
+    },
+    "tech": [
+     "Power BI"
+    ],
+    "challenge": {
+     "en": "Global sales and employee performance data needed to be brought together for decision-making and secure reporting.",
+     "de": "Globale Vertriebs- und Leistungsdaten sollten für Entscheidungen und sicheres Reporting zusammengeführt werden."
+    },
+    "solution": {
+     "en": "Power BI dashboards that consolidate the data into a single reporting view.",
+     "de": "Power-BI-Dashboards, die die Daten in einer gemeinsamen Berichtsansicht bündeln."
+    },
+    "features": {
+     "en": [
+      "Consolidated global sales data",
+      "Employee performance reporting",
+      "Interactive dashboards",
+      "Secure reporting"
+     ],
+     "de": [
+      "Gebündelte globale Vertriebsdaten",
+      "Reporting zur Mitarbeiterleistung",
+      "Interaktive Dashboards",
+      "Sicheres Reporting"
+     ]
+    },
+    "benefits": {
+     "en": "Better-informed business decisions based on consolidated data.",
+     "de": "Fundiertere Geschäftsentscheidungen auf Basis gebündelter Daten."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  },
+  {
+   "slug": "automation-qa",
+   "data": {
+    "date": "",
+    "num": "04",
+    "thumb": "assets/case-study-meter-validation.jpg",
+    "img": "assets/case-study-meter-validation.jpg",
+    "cat": {
+     "en": "Client Solution",
+     "de": "Kundenlösung"
+    },
+    "title": {
+     "en": "Automation & QA Support",
+     "de": "Automatisierungs- & QA-Support"
+    },
+    "sub": {
+     "en": "Utility Automation",
+     "de": "Automatisierung für Versorger"
+    },
+    "desc": {
+     "en": "Continuous enhancement, quality assurance, testing and technical support for deployed utility automation solutions.",
+     "de": "Kontinuierliche Weiterentwicklung, Qualitätssicherung, Tests und technischer Support für eingesetzte Automatisierungslösungen von Versorgern."
+    },
+    "tech": [
+     "Process Automation",
+     "Quality Assurance"
+    ],
+    "challenge": {
+     "en": "Deployed utility automation solutions need ongoing enhancement, testing and support.",
+     "de": "Eingesetzte Automatisierungslösungen für Versorger benötigen laufende Weiterentwicklung, Tests und Support."
+    },
+    "solution": {
+     "en": "Continuous enhancement, quality assurance, testing and technical support for the deployed solutions.",
+     "de": "Kontinuierliche Weiterentwicklung, Qualitätssicherung, Tests und technischer Support für die eingesetzten Lösungen."
+    },
+    "features": {
+     "en": [
+      "Continuous enhancement",
+      "Quality assurance",
+      "Testing",
+      "Technical support"
+     ],
+     "de": [
+      "Kontinuierliche Weiterentwicklung",
+      "Qualitätssicherung",
+      "Tests",
+      "Technischer Support"
+     ]
+    },
+    "benefits": {
+     "en": "Stable, well-maintained automation solutions in daily use.",
+     "de": "Stabile, gut gepflegte Automatisierungslösungen im täglichen Einsatz."
+    },
+    "status": {
+     "en": "Ongoing support",
+     "de": "Laufender Support"
+    }
+   }
+  },
+  {
+   "slug": "isi-teampilot",
+   "data": {
+    "date": "",
+    "num": "05",
+    "thumb": "assets/careers-ai-tech.jpg",
+    "img": "assets/careers-ai-tech.jpg",
+    "cat": {
+     "en": "Internal Innovation",
+     "de": "Interne Innovation"
+    },
+    "title": {
+     "en": "ISI-TeamPilot",
+     "de": "ISI-TeamPilot"
+    },
+    "sub": {
+     "en": "AI-Powered Employee Assistant",
+     "de": "KI-gestützter Mitarbeiterassistent"
+    },
+    "desc": {
+     "en": "An intelligent assistant that helps employees access company policies, documentation, templates and organizational information directly through Microsoft Teams.",
+     "de": "Ein intelligenter Assistent, über den Mitarbeitende direkt in Microsoft Teams auf Richtlinien, Dokumentation, Vorlagen und Organisationsinformationen zugreifen."
+    },
+    "tech": [
+     "Copilot Studio",
+     "Microsoft Teams"
+    ],
+    "challenge": {
+     "en": "Employees needed easier access to company policies, documentation, templates and organizational information.",
+     "de": "Mitarbeitende sollten einfacher auf Richtlinien, Dokumentation, Vorlagen und Organisationsinformationen zugreifen können."
+    },
+    "solution": {
+     "en": "An assistant built with Copilot Studio that answers these questions directly in Microsoft Teams.",
+     "de": "Ein mit Copilot Studio entwickelter Assistent, der diese Fragen direkt in Microsoft Teams beantwortet."
+    },
+    "features": {
+     "en": [
+      "Company policies",
+      "Documentation and templates",
+      "Organizational information",
+      "Available in Microsoft Teams"
+     ],
+     "de": [
+      "Unternehmensrichtlinien",
+      "Dokumentation und Vorlagen",
+      "Organisationsinformationen",
+      "Verfügbar in Microsoft Teams"
+     ]
+    },
+    "benefits": {
+     "en": "Faster access to internal information without leaving Microsoft Teams.",
+     "de": "Schnellerer Zugriff auf interne Informationen, ohne Microsoft Teams zu verlassen."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  },
+  {
+   "slug": "myday-workplace",
+   "data": {
+    "date": "",
+    "num": "06",
+    "thumb": "assets/loc-office-workspace.jpg",
+    "img": "assets/loc-office-workspace.jpg",
+    "cat": {
+     "en": "Internal Innovation",
+     "de": "Interne Innovation"
+    },
+    "title": {
+     "en": "Myday@WorkPlace",
+     "de": "Myday@WorkPlace"
+    },
+    "sub": {
+     "en": "Employee Leave Management",
+     "de": "Urlaubs- und Abwesenheitsverwaltung"
+    },
+    "desc": {
+     "en": "An application that simplifies employee leave and permission requests, approval workflows, balance tracking and team availability management.",
+     "de": "Eine Anwendung, die Urlaubs- und Abwesenheitsanträge, Genehmigungen, Kontingentverwaltung und Teamverfügbarkeit vereinfacht."
+    },
+    "tech": [
+     "Power Apps"
+    ],
+    "challenge": {
+     "en": "Leave and permission requests, approvals, balances and team availability needed a simpler process.",
+     "de": "Urlaubs- und Abwesenheitsanträge, Genehmigungen, Kontingente und Teamverfügbarkeit sollten einfacher abgewickelt werden."
+    },
+    "solution": {
+     "en": "A Power Apps application covering requests, approval workflows, balance tracking and team availability.",
+     "de": "Eine Power-Apps-Anwendung für Anträge, Genehmigungsabläufe, Kontingente und Teamverfügbarkeit."
+    },
+    "features": {
+     "en": [
+      "Leave and permission requests",
+      "Approval workflows",
+      "Balance tracking",
+      "Team availability"
+     ],
+     "de": [
+      "Urlaubs- und Abwesenheitsanträge",
+      "Genehmigungsabläufe",
+      "Kontingentübersicht",
+      "Teamverfügbarkeit"
+     ]
+    },
+    "benefits": {
+     "en": "Easier leave planning for employees and managers.",
+     "de": "Einfachere Urlaubsplanung für Mitarbeitende und Führungskräfte."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  },
+  {
+   "slug": "dualcode-sap-assist",
+   "data": {
+    "date": "",
+    "num": "07",
+    "thumb": "assets/sap.jpg",
+    "img": "assets/sap.jpg",
+    "cat": {
+     "en": "Internal Innovation",
+     "de": "Interne Innovation"
+    },
+    "title": {
+     "en": "DualCode SAP Assist",
+     "de": "DualCode SAP Assist"
+    },
+    "sub": {
+     "en": "Multilingual SAP Assistance",
+     "de": "Mehrsprachige SAP-Unterstützung"
+    },
+    "desc": {
+     "en": "A bilingual chatbot that provides English and German explanations of SAP reading types and reading reason codes.",
+     "de": "Ein zweisprachiger Chatbot, der SAP-Ablesearten und Ablesegründe auf Englisch und Deutsch erklärt."
+    },
+    "tech": [
+     "SAP",
+     "Copilot Studio",
+     "Microsoft Teams"
+    ],
+    "challenge": {
+     "en": "Colleagues needed quick, bilingual explanations of SAP reading types and reading reason codes.",
+     "de": "Kolleginnen und Kollegen benötigten schnelle, zweisprachige Erklärungen zu SAP-Ablesearten und Ablesegründen."
+    },
+    "solution": {
+     "en": "A Copilot Studio chatbot in Microsoft Teams that explains the codes in English and German.",
+     "de": "Ein Copilot-Studio-Chatbot in Microsoft Teams, der die Codes auf Englisch und Deutsch erklärt."
+    },
+    "features": {
+     "en": [
+      "English and German explanations",
+      "SAP reading types",
+      "Reading reason codes",
+      "Available in Microsoft Teams"
+     ],
+     "de": [
+      "Erklärungen auf Englisch und Deutsch",
+      "SAP-Ablesearten",
+      "Ablesegründe",
+      "Verfügbar in Microsoft Teams"
+     ]
+    },
+    "benefits": {
+     "en": "Faster answers to recurring SAP questions in both working languages.",
+     "de": "Schnellere Antworten auf wiederkehrende SAP-Fragen in beiden Arbeitssprachen."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  },
+  {
+   "slug": "multilingual-translator",
+   "data": {
+    "date": "",
+    "num": "08",
+    "thumb": "assets/careers-german-class.jpg",
+    "img": "assets/careers-german-class.jpg",
+    "cat": {
+     "en": "Internal Innovation",
+     "de": "Interne Innovation"
+    },
+    "title": {
+     "en": "Multilingual Translator",
+     "de": "Mehrsprachiger Übersetzer"
+    },
+    "sub": {
+     "en": "Simplifying Communication",
+     "de": "Kommunikation vereinfachen"
+    },
+    "desc": {
+     "en": "An intelligent chatbot that translates multilingual content into simplified English, supporting collaboration across international teams.",
+     "de": "Ein intelligenter Chatbot, der mehrsprachige Inhalte in vereinfachtes Englisch übersetzt und die Zusammenarbeit internationaler Teams unterstützt."
+    },
+    "tech": [
+     "Copilot Studio",
+     "Microsoft Teams"
+    ],
+    "challenge": {
+     "en": "International teams work with content in several languages.",
+     "de": "Internationale Teams arbeiten mit Inhalten in mehreren Sprachen."
+    },
+    "solution": {
+     "en": "A Copilot Studio chatbot in Microsoft Teams that translates multilingual content into simplified English.",
+     "de": "Ein Copilot-Studio-Chatbot in Microsoft Teams, der mehrsprachige Inhalte in vereinfachtes Englisch übersetzt."
+    },
+    "features": {
+     "en": [
+      "Multilingual input",
+      "Simplified English output",
+      "Available in Microsoft Teams"
+     ],
+     "de": [
+      "Mehrsprachige Eingaben",
+      "Ausgabe in vereinfachtem Englisch",
+      "Verfügbar in Microsoft Teams"
+     ]
+    },
+    "benefits": {
+     "en": "Easier collaboration across international teams.",
+     "de": "Einfachere Zusammenarbeit in internationalen Teams."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  },
+  {
+   "slug": "pv-price-research",
+   "data": {
+    "date": "",
+    "num": "09",
+    "thumb": "assets/case-study-pv-price-research-thumb.jpg",
+    "img": "assets/case-study-pv-price-research.jpg",
+    "cat": {
+     "en": "Market Research & Automation",
+     "de": "Marktrecherche & Automatisierung"
+    },
+    "title": {
+     "en": "PV Price Research (Project Komponentliste)",
+     "de": "PV-Preisrecherche (Projekt Komponentliste)"
+    },
+    "sub": {
+     "en": "Automated market research for procurement",
+     "de": "Automatisierte Marktrecherche für die Beschaffung"
+    },
+    "desc": {
+     "en": "An automated market research solution that monitors material prices and availability across German industrial and retail websites, supporting procurement decisions and improving data reliability.",
+     "de": "Eine automatisierte Marktrecherche, die Materialpreise und Verfügbarkeiten auf deutschen Industrie- und Handelswebsites überwacht, Beschaffungsentscheidungen unterstützt und die Zuverlässigkeit der Daten verbessert."
+    },
+    "tech": [
+     "UiPath",
+     "Robotic Process Automation"
+    ],
+    "challenge": {
+     "en": "Procurement decisions depend on current material prices and availability, which had to be researched across German industrial and retail websites.",
+     "de": "Beschaffungsentscheidungen hängen von aktuellen Materialpreisen und Verfügbarkeiten ab, die auf deutschen Industrie- und Handelswebsites recherchiert werden mussten."
+    },
+    "solution": {
+     "en": "UiPath software robots collect material prices and availability information from the relevant websites automatically, in research workflows that can be scaled and with quality checks that verify the collected data.",
+     "de": "UiPath-Softwareroboter erfassen Materialpreise und Verfügbarkeiten automatisch von den relevanten Websites – in skalierbaren Recherche-Workflows und mit Qualitätsprüfungen, die die erfassten Daten verifizieren."
+    },
+    "features": {
+     "en": [
+      "Automated price collection",
+      "Material availability monitoring",
+      "Scalable research workflows",
+      "Quality assurance & data verification"
+     ],
+     "de": [
+      "Automatisierte Preiserfassung",
+      "Überwachung der Materialverfügbarkeit",
+      "Skalierbare Recherche-Workflows",
+      "Qualitätssicherung & Datenprüfung"
+     ]
+    },
+    "benefits": {
+     "en": "Up-to-date price and availability information to support procurement decisions, with more reliable data.",
+     "de": "Aktuelle Preis- und Verfügbarkeitsinformationen als Grundlage für Beschaffungsentscheidungen – mit zuverlässigeren Daten."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  },
+  {
+   "slug": "leave-management",
+   "data": {
+    "date": "",
+    "num": "10",
+    "thumb": "assets/case-study-leave-management-thumb.jpg",
+    "img": "assets/case-study-leave-management.jpg",
+    "cat": {
+     "en": "Internal Innovation – Parent Company",
+     "de": "Interne Innovation – Muttergesellschaft"
+    },
+    "title": {
+     "en": "Leave Management Application",
+     "de": "Anwendung zur Urlaubsverwaltung"
+    },
+    "sub": {
+     "en": "Digital leave requests and approvals for the parent company",
+     "de": "Digitale Urlaubsanträge und Genehmigungen für die Muttergesellschaft"
+    },
+    "desc": {
+     "en": "A digital leave management application developed for the parent company to streamline employee leave requests, approval workflows, leave tracking and communication.",
+     "de": "Eine digitale Anwendung zur Urlaubsverwaltung, entwickelt für die Muttergesellschaft, die Urlaubsanträge, Genehmigungsworkflows, die Übersicht über Abwesenheiten und die Kommunikation vereinfacht."
+    },
+    "tech": [
+     "Power Apps",
+     "SharePoint",
+     "Power Automate",
+     "Microsoft Teams"
+    ],
+    "challenge": {
+     "en": "At the parent company, leave requests, approvals, leave tracking and the related communication needed a simpler, digital process.",
+     "de": "In der Muttergesellschaft sollten Urlaubsanträge, Genehmigungen, die Übersicht über Abwesenheiten und die zugehörige Kommunikation in einem einfacheren, digitalen Prozess abgewickelt werden."
+    },
+    "solution": {
+     "en": "An application built with Power Apps and SharePoint, where Power Automate handles the approval workflows and Microsoft Teams notifies employees and approvers. Role-based access controls who can see and approve requests. It is separate from the Myday@WorkPlace application used at ESC India.",
+     "de": "Eine Anwendung auf Basis von Power Apps und SharePoint, in der Power Automate die Genehmigungsworkflows steuert und Microsoft Teams Mitarbeitende und Genehmigende benachrichtigt. Ein rollenbasierter Zugriff regelt, wer Anträge sehen und genehmigen darf. Sie ist unabhängig von der Anwendung Myday@WorkPlace bei ESC India."
+    },
+    "features": {
+     "en": [
+      "Digital leave requests",
+      "Automated approval workflows",
+      "Leave tracking",
+      "Teams notifications",
+      "Role-based access"
+     ],
+     "de": [
+      "Digitale Urlaubsanträge",
+      "Automatisierte Genehmigungsworkflows",
+      "Übersicht über Abwesenheiten",
+      "Benachrichtigungen in Teams",
+      "Rollenbasierter Zugriff"
+     ]
+    },
+    "benefits": {
+     "en": "A simpler, more transparent leave process for employees and approvers, with a clear overview of leave.",
+     "de": "Ein einfacherer, transparenterer Urlaubsprozess für Mitarbeitende und Genehmigende – mit klarer Übersicht über Abwesenheiten."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  },
+  {
+   "slug": "celebration-messages",
+   "data": {
+    "date": "",
+    "num": "11",
+    "thumb": "assets/case-study-celebration-messages-thumb.jpg",
+    "img": "assets/case-study-celebration-messages.jpg",
+    "cat": {
+     "en": "Internal Innovation",
+     "de": "Interne Innovation"
+    },
+    "title": {
+     "en": "Automated Employee Celebration Messages",
+     "de": "Automatisierte Glückwunschnachrichten"
+    },
+    "sub": {
+     "en": "Birthday and work anniversary wishes in Microsoft Teams",
+     "de": "Geburtstags- und Jubiläumsglückwünsche in Microsoft Teams"
+    },
+    "desc": {
+     "en": "An automated employee engagement solution that delivers birthday and work anniversary wishes through Microsoft Teams for ESC and its parent company.",
+     "de": "Eine automatisierte Lösung zur Mitarbeiterbindung, die Glückwünsche zu Geburtstagen und Dienstjubiläen über Microsoft Teams an die Mitarbeitenden von ESC und der Muttergesellschaft übermittelt."
+    },
+    "tech": [
+     "Power Automate",
+     "SharePoint",
+     "Microsoft Teams"
+    ],
+    "challenge": {
+     "en": "Remembering and sending birthday and work anniversary wishes by hand, across ESC and the parent company, is easy to miss.",
+     "de": "Glückwünsche zu Geburtstagen und Dienstjubiläen bei ESC und der Muttergesellschaft manuell im Blick zu behalten und zu versenden, geht leicht unter."
+    },
+    "solution": {
+     "en": "Scheduled Power Automate workflows, working with SharePoint, post birthday and work anniversary wishes to Microsoft Teams automatically.",
+     "de": "Geplante Power-Automate-Workflows veröffentlichen in Verbindung mit SharePoint Geburtstags- und Jubiläumsglückwünsche automatisch in Microsoft Teams."
+    },
+    "features": {
+     "en": [
+      "Automated birthday wishes",
+      "Work anniversary notifications",
+      "Scheduled workflows",
+      "Microsoft Teams integration"
+     ],
+     "de": [
+      "Automatische Geburtstagsglückwünsche",
+      "Benachrichtigungen zu Dienstjubiläen",
+      "Geplante Workflows",
+      "Integration in Microsoft Teams"
+     ]
+    },
+    "benefits": {
+     "en": "Colleagues are recognised on their special days without manual effort.",
+     "de": "Kolleginnen und Kollegen werden an ihren besonderen Tagen gewürdigt – ganz ohne manuellen Aufwand."
+    },
+    "status": {
+     "en": "To be confirmed",
+     "de": "Wird ergänzt"
+    }
+   }
+  }
+ ],
+ "esc_jobs": [
+  {
+   "slug": "bpa",
+   "data": {
+    "featured": true,
+    "title": {
+     "en": "Business Process Analyst",
+     "de": "Business Process Analyst"
+    },
+    "dept": {
+     "en": "Business Process Services",
+     "de": "Geschäftsprozess-Services"
+    },
+    "location": {
+     "en": "Trivandrum, IN",
+     "de": "Trivandrum, IN"
+    },
+    "type": {
+     "en": "Full-time",
+     "de": "Vollzeit"
+    },
+    "badge": {
+     "en": "Sample Position",
+     "de": "Beispielstelle"
+    },
+    "summary": {
+     "en": "Collaborate with Indo-German utility teams to analyse, optimise and document core operational processes across Energy, Gas and Water clients.",
+     "de": "Arbeiten Sie mit deutsch-indischen Versorgungsteams zusammen, um zentrale Geschäftsprozesse für Energie-, Gas- und Wasserkunden zu analysieren und zu optimieren."
+    },
+    "responsibilities": {
+     "en": [
+      "Map and evaluate end-to-end utility business processes and identify efficiency improvements.",
+      "Coordinate closely with project stakeholders in India and Germany on requirements and deliverables.",
+      "Support digitalisation, quality assurance and structured workflow transitions."
+     ],
+     "de": [
+      "Erfassung und Bewertung von End-to-End-Prozessen in der Versorgungswirtschaft.",
+      "Enge Abstimmung mit Projektpartnern in Indien und Deutschland zu Anforderungen und Ergebnissen.",
+      "Unterstützung bei Digitalisierung, Qualitätssicherung und strukturierter Prozessoptimierung."
+     ]
+    },
+    "requirements": {
+     "en": [
+      "Bachelor’s degree in Business, Engineering, Information Systems or related discipline.",
+      "Strong analytical mindset, structured documentation skills and clear English communication.",
+      "Interest in utility-sector operations and cross-cultural Indo-German teamwork (German A1/A2 is a plus)."
+     ],
+     "de": [
+      "Abgeschlossenes Studium in Wirtschaft, Ingenieurwesen, Informatik oder einem verwandten Bereich.",
+      "Analytische Denkweise, strukturierte Arbeitsweise und sichere Englischkenntnisse.",
+      "Interesse an Versorgungsprozessen und deutsch-indischer Zusammenarbeit (Deutsch A1/A2 von Vorteil)."
+     ]
+    }
+   }
+  },
+  {
+   "slug": "swe",
+   "data": {
+    "featured": true,
+    "title": {
+     "en": "Software Engineer",
+     "de": "Software Engineer"
+    },
+    "dept": {
+     "en": "Application Development & AI",
+     "de": "Anwendungsentwicklung & KI"
+    },
+    "location": {
+     "en": "Trivandrum, IN",
+     "de": "Trivandrum, IN"
+    },
+    "type": {
+     "en": "Full-time",
+     "de": "Vollzeit"
+    },
+    "badge": {
+     "en": "Sample Position",
+     "de": "Beispielstelle"
+    },
+    "summary": {
+     "en": "Design, build and maintain scalable web applications, APIs and AI-assisted enterprise tools powering modern utility operations.",
+     "de": "Entwickeln und pflegen Sie skalierbare Webanwendungen, Schnittstellen und KI-gestützte Unternehmenslösungen für moderne Versorgungsbetriebe."
+    },
+    "responsibilities": {
+     "en": [
+      "Develop reliable, secure full-stack software solutions using modern frameworks and cloud-ready architectures.",
+      "Collaborate with product specialists and German client teams across agile sprint cycles.",
+      "Write clean, maintainable code with automated testing and security best practices."
+     ],
+     "de": [
+      "Entwicklung zuverlässiger, sicherer Full-Stack-Softwarelösungen mit modernen Frameworks.",
+      "Zusammenarbeit mit Fachspezialisten und deutschen Kundenteams in agilen Sprints.",
+      "Erstellung wartbaren Codes inklusive automatisierter Tests und hoher Sicherheitsstandards."
+     ]
+    },
+    "requirements": {
+     "en": [
+      "2+ years of experience with modern JavaScript/TypeScript, Python, Java or .NET.",
+      "Experience building REST APIs, responsive user interfaces and relational databases.",
+      "Strong problem-solving attitude and enthusiasm for clean software craftsmanship."
+     ],
+     "de": [
+      "Mindestens 2 Jahre Erfahrung mit JavaScript/TypeScript, Python, Java oder .NET.",
+      "Erfahrung mit REST-APIs, modernen Benutzeroberflächen und relationalen Datenbanken.",
+      "Ausgeprägte Problemlösungskompetenz und Freude an sauberer Softwareentwicklung."
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ai-eng",
+   "data": {
+    "featured": false,
+    "title": {
+     "en": "AI & Automation Engineer",
+     "de": "KI- & Automatisierungsingenieur"
+    },
+    "dept": {
+     "en": "Technology & Innovation",
+     "de": "Technologie & Innovation"
+    },
+    "location": {
+     "en": "Trivandrum, IN · Hybrid",
+     "de": "Trivandrum, IN · Hybrid"
+    },
+    "type": {
+     "en": "Full-time",
+     "de": "Vollzeit"
+    },
+    "badge": {
+     "en": "Sample Position",
+     "de": "Beispielstelle"
+    },
+    "summary": {
+     "en": "Build practical AI assistants, intelligent document processing pipelines and workflow automations tailored to enterprise utility data.",
+     "de": "Entwickeln Sie praxisnahe KI-Assistenten, intelligente Dokumenten-Pipelines und Prozessautomatisierungen für Versorgungsunternehmen."
+    },
+    "responsibilities": {
+     "en": [
+      "Prototype and deploy secure AI agents and automation workflows under ISO/IEC 27001 standards.",
+      "Integrate LLM and OCR capabilities with legacy enterprise databases and portals.",
+      "Evaluate model accuracy, governance controls and measurable operational ROI."
+     ],
+     "de": [
+      "Entwicklung und Betrieb sicherer KI-Agenten und Automatisierungen nach ISO/IEC 27001.",
+      "Integration von KI- und OCR-Funktionen in bestehende Unternehmenssysteme.",
+      "Bewertung von Qualität, Governance und operativem Mehrwert."
+     ]
+    },
+    "requirements": {
+     "en": [
+      "Hands-on experience with Python, automation tooling, NLP/LLM integration or data pipelines.",
+      "Strong understanding of data privacy, access control and enterprise software engineering.",
+      "Curiosity to turn emerging AI technologies into dependable everyday business solutions."
+     ],
+     "de": [
+      "Praktische Erfahrung mit Python, Automatisierung, NLP/LLM-Integration oder Datenpipelines.",
+      "Fundiertes Verständnis von Datenschutz, Zugriffssteuerung und Software-Engineering.",
+      "Begeisterung dafür, moderne KI-Technologien zuverlässig in den Arbeitsalltag zu bringen."
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sap-cons",
+   "data": {
+    "featured": false,
+    "title": {
+     "en": "SAP Technical Consultant",
+     "de": "SAP Technical Consultant"
+    },
+    "dept": {
+     "en": "SAP New Tech",
+     "de": "SAP New Tech"
+    },
+    "location": {
+     "en": "Trivandrum, IN",
+     "de": "Trivandrum, IN"
+    },
+    "type": {
+     "en": "Full-time",
+     "de": "Vollzeit"
+    },
+    "badge": {
+     "en": "Sample Position",
+     "de": "Beispielstelle"
+    },
+    "summary": {
+     "en": "Support SAP landscape modernisation, system integration and utility-specific extensions for European energy and water enterprises.",
+     "de": "Unterstützen Sie die Modernisierung von SAP-Landschaften, Systemintegrationen und Erweiterungen für europäische Versorgungsunternehmen."
+    },
+    "responsibilities": {
+     "en": [
+      "Implement and enhance integrations connecting SAP modules with modern web and AI services.",
+      "Support data migration, interface monitoring and technical troubleshooting for utility clients.",
+      "Document architecture decisions and collaborate with Indo-German functional consultants."
+     ],
+     "de": [
+      "Umsetzung und Erweiterung von Schnittstellen zwischen SAP-Modulen und modernen Web- sowie KI-Diensten.",
+      "Begleitung von Datenmigrationen, Monitoring und technischem Support für Versorgungskunden.",
+      "Technische Dokumentation und Zusammenarbeit mit deutsch-indischen Beraterteams."
+     ]
+    },
+    "requirements": {
+     "en": [
+      "Experience in SAP ABAP, SAP BTP, OData/API integration or SAP IS-U environments.",
+      "Understanding of enterprise change management and clean technical documentation.",
+      "Strong teamwork and communication skills across international project teams."
+     ],
+     "de": [
+      "Erfahrung in SAP ABAP, SAP BTP, OData/API-Integration oder SAP IS-U.",
+      "Verständnis für strukturiertes Change-Management und saubere Dokumentation.",
+      "Teamfähigkeit und klare Kommunikation in internationalen Projektteams."
+     ]
+    }
+   }
+  },
+  {
+   "slug": "data-dig",
+   "data": {
+    "featured": false,
+    "title": {
+     "en": "Data Digitalisation Specialist",
+     "de": "Spezialist für Datendigitalisierung"
+    },
+    "dept": {
+     "en": "Digitalisation & Process Management",
+     "de": "Digitalisierung & Prozessmanagement"
+    },
+    "location": {
+     "en": "Trivandrum, IN",
+     "de": "Trivandrum, IN"
+    },
+    "type": {
+     "en": "Full-time",
+     "de": "Vollzeit"
+    },
+    "badge": {
+     "en": "Sample Position",
+     "de": "Beispielstelle"
+    },
+    "summary": {
+     "en": "Transform legacy records and technical utility archives into structured, validated, searchable digital assets.",
+     "de": "Überführen Sie Bestandsakten und technische Versorgungsarchive in strukturierte, geprüfte und durchsuchbare digitale Datenbestände."
+    },
+    "responsibilities": {
+     "en": [
+      "Execute structured capture, verification and cleansing of complex utility datasets.",
+      "Follow strict ISO/IEC 27001 information security and data quality protocols.",
+      "Collaborate with process leads to streamline recurring validation workflows."
+     ],
+     "de": [
+      "Strukturierte Erfassung, Prüfung und Bereinigung komplexer Versorgungsdatensätze.",
+      "Einhaltung strenger ISO/IEC-27001-Informationssicherheits- und Qualitätsstandards.",
+      "Zusammenarbeit mit Prozessverantwortlichen zur Optimierung wiederkehrender Prüfprozesse."
+     ]
+    },
+    "requirements": {
+     "en": [
+      "High attention to detail, accuracy and familiarity with structured data tools or spreadsheets.",
+      "Ability to work reliably with sensitive operational documentation.",
+      "Willingness to learn German utility terminology and digitalisation platforms."
+     ],
+     "de": [
+      "Hohe Sorgfalt, Genauigkeit und sicherer Umgang mit strukturierten Datentools.",
+      "Zuverlässiger Umgang mit sensibler Betriebsdokumentation.",
+      "Bereitschaft zur Einarbeitung in deutsche Versorgungsbegriffe und Digitalisierungsplattformen."
+     ]
+    }
+   }
+  },
+  {
+   "slug": "qa-comp",
+   "data": {
+    "featured": false,
+    "title": {
+     "en": "Quality & Compliance Analyst",
+     "de": "Quality & Compliance Analyst"
+    },
+    "dept": {
+     "en": "Security & Compliance",
+     "de": "Sicherheit & Compliance"
+    },
+    "location": {
+     "en": "Trivandrum, IN",
+     "de": "Trivandrum, IN"
+    },
+    "type": {
+     "en": "Full-time",
+     "de": "Vollzeit"
+    },
+    "badge": {
+     "en": "Sample Position",
+     "de": "Beispielstelle"
+    },
+    "summary": {
+     "en": "Champion information security, audit readiness and operational quality across ESC delivery teams in alignment with ISO/IEC 27001:2022.",
+     "de": "Fördern Sie Informationssicherheit, Audit-Bereitschaft und operative Qualität über alle ESC-Teams hinweg im Einklang mit ISO/IEC 27001:2022."
+    },
+    "responsibilities": {
+     "en": [
+      "Support internal quality reviews, compliance documentation and risk assessments.",
+      "Track process KPIs and partner with operational teams on continuous improvement.",
+      "Assist with Indo-German regulatory alignment and client audit preparations."
+     ],
+     "de": [
+      "Begleitung interner Qualitätsprüfungen, Compliance-Dokumentationen und Risikobewertungen.",
+      "Auswertung von Prozess-KPIs und Zusammenarbeit mit Fachbereichen zur kontinuierlichen Verbesserung.",
+      "Unterstützung bei deutsch-indischen Compliance-Anforderungen und Kundenaudits."
+     ]
+    },
+    "requirements": {
+     "en": [
+      "Experience in quality assurance, information security governance or process auditing.",
+      "Familiarity with ISO 27001, GDPR principles or enterprise compliance frameworks.",
+      "Clear written communication and a proactive, collaborative mindset."
+     ],
+     "de": [
+      "Erfahrung in Qualitätssicherung, Informationssicherheit oder Prozessaudits.",
+      "Kenntnisse in ISO 27001, DSGVO-Grundsätzen oder Compliance-Frameworks.",
+      "Klare schriftliche Kommunikation und lösungsorientierte Arbeitsweise."
+     ]
+    }
+   }
+  }
+ ]
+}
