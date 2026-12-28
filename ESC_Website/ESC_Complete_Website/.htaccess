@@ -1,0 +1,41 @@
+# ESC corporate website on BigRock (Apache 2.4)
+Options -Indexes
+DirectoryIndex index.html
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP_HOST} !^localhost
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+
+  # Pages: always re-check, so content changes show immediately
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
+  <FilesMatch "\.(css|js)$">
+    <If "%{REQUEST_URI} =~ m#/cms-data/#">
+      # Written by ESC Content Studio on every publish: always re-check
+      Header set Cache-Control "no-cache"
+    </If>
+    <Else>
+      # Loaded with ?v=<version>, so browsers may keep them for a month
+      Header set Cache-Control "public, max-age=2592000"
+    </Else>
+  </FilesMatch>
+
+  <FilesMatch "\.(jpe?g|png|webp|gif|svg|mp4|woff2?)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# Never serve project notes
+<FilesMatch "^README">
+  Require all denied
+</FilesMatch>

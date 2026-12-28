@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>News &amp; Insights | ESC Utility Services Pvt. Ltd.</title>
+  <meta name="robots" content="noindex"/>
+  <noscript><meta http-equiv="refresh" content="0; url=news.html"/></noscript>
+  <script>
+    // The former combined "News and Blogs" page is now split into news.html and insights.html.
+    // Old links (e.g. news-and-blogs.html?article=sap-ai) are forwarded to the right page.
+    (function () {
+      var q = new URLSearchParams(location.search);
+      var article = q.get('article');
+      var filter = (q.get('filter') || '').toLowerCase();
+      var insightsArticles = { 'sap-ai': 1, 'ai-utilities': 1 };
+      var insightsFilters = { blogs: 1, technology: 1, industry: 1 };
+      var page = (article && insightsArticles[article]) || (!article && insightsFilters[filter]) ? 'insights.html' : 'news.html';
+      location.replace(page + (article ? '?article=' + encodeURIComponent(article) : ''));
+    })();
+  </script>
+</head>
+<body>
+  <p><a href="news.html">News</a> · <a href="insights.html">Company Insights</a></p>
+</body>
+</html>

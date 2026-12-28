@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+backend/.data/
+backend/uploads/
+*.log
+*.tsbuildinfo
+
+# Written by ESC Content Studio on the server. Never commit or upload this folder.
+frontend/public/content/
+.env.local
